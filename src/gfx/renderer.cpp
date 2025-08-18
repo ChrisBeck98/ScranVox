@@ -1,6 +1,8 @@
 #include "renderer.h"
 #include <include/glad/glad.h>
 #include <vector>
+#define STB_IMAGE_IMPLEMENTATION
+#include "../stb_image.h"
 
 unsigned createProceduralAtlas(int tilesX, int tilesY, int tilePx){
   const int W = tilesX*tilePx;
@@ -65,4 +67,22 @@ void drawMesh(const GpuMesh& m){
   glBindVertexArray(m.vao);
   glDrawElements(GL_TRIANGLES, (GLsizei)m.indexCount, GL_UNSIGNED_INT, 0);
   glBindVertexArray(0);
+}
+
+unsigned loadTexture2D(const char* path) {
+    int w, h, n;
+    stbi_uc* data = stbi_load(path, &w, &h, &n, 4);
+    if (!data) return 0;
+
+    unsigned tex = 0; glGenTextures(1, &tex);
+    glBindTexture(GL_TEXTURE_2D, tex);
+    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_NEAREST_MIPMAP_NEAREST);
+    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_NEAREST);
+    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_CLAMP_TO_EDGE);
+    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_CLAMP_TO_EDGE);
+    glPixelStorei(GL_UNPACK_ALIGNMENT, 1);
+    glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA8, w, h, 0, GL_RGBA, GL_UNSIGNED_BYTE, data);
+    glGenerateMipmap(GL_TEXTURE_2D);
+    stbi_image_free(data);
+    return tex;
 }

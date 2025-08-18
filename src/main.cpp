@@ -3,6 +3,8 @@
 #include <vector>
 #include <unordered_set>
 
+#include <../stb_image.h>
+
 #include <include/glad/glad.h>
 #include <GLFW/glfw3.h>
 
@@ -56,8 +58,10 @@ int main(){
     return 1;
   }
 
+
   // Procedural atlas
-  unsigned atlasTex = createProceduralAtlas(4,4,64);
+  unsigned atlasTex = loadTexture2D("b:/scranvox/assets/textures/atlas.png");
+  if (!atlasTex) { std::fprintf(stderr, "Failed to load atlas.png\n"); return 1; }
 
   // World
   World world;

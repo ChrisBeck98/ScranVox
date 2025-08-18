@@ -18,3 +18,4 @@ struct GpuMesh {
 unsigned createProceduralAtlas(int tilesX=4, int tilesY=4, int tilePx=64);
 void uploadMesh(const Mesh& m, GpuMesh& out);
 void drawMesh(const GpuMesh& m);
+unsigned loadTexture2D(const char* path); 
