@@ -2,10 +2,10 @@
 <Project>
   <ProjectOutputs>
     <ProjectOutput>
-      <FullPath>B:\ScranVox\build\x64\Debug\ZERO_CHECK</FullPath>
+      <FullPath>B:\ScranVox\build\_deps\glad-build\x64\Debug\ZERO_CHECK</FullPath>
     </ProjectOutput>
     <ProjectOutput>
-      <FullPath>B:\ScranVox\build\x64\Debug\glad-generate-files</FullPath>
+      <FullPath>B:\ScranVox\build\_deps\glad-build\x64\Debug\glad-generate-files</FullPath>
     </ProjectOutput>
   </ProjectOutputs>
   <ContentFiles />

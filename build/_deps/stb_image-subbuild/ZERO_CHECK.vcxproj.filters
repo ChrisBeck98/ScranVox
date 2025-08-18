@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="B:\ScranVox\build\_deps\stb_image-subbuild\CMakeFiles\0a98b11729f3f67b62c4d99d9de29d32\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{71F25DD6-8AD8-3098-9EC2-9414BDC09F0A}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

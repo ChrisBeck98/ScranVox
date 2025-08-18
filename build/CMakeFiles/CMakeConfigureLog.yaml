@@ -79,7 +79,7 @@ events:
       The output was:
       0
       MSBuild version 17.14.14+a129329f1 for .NET Framework
-      Build started 18/08/2025 10:17:43.
+      Build started 18/08/2025 12:23:58.
       
       Project "B:\\ScranVox\\build\\CMakeFiles\\4.1.0\\CompilerIdCXX\\CompilerIdCXX.vcxproj" on node 1 (default targets).
       PrepareForBuild:
@@ -108,7 +108,7 @@ events:
           0 Warning(s)
           0 Error(s)
       
-      Time Elapsed 00:00:01.50
+      Time Elapsed 00:00:02.10
       
       
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
@@ -934,51 +934,50 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-tzcojy"
-      binary: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-tzcojy"
+      source: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-1fz174"
+      binary: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-1fz174"
     cmakeVariables:
-      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /EHsc"
-      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
       CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
       CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
     buildResult:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-tzcojy'
+        Change Dir: 'B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-1fz174'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_83ec2.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_e773b.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         MSBuild version 17.14.14+a129329f1 for .NET Framework
-        Build started 18/08/2025 10:17:46.
+        Build started 18/08/2025 12:24:01.
         
-        Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tzcojy\\cmTC_83ec2.vcxproj" on node 1 (default targets).
+        Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1fz174\\cmTC_e773b.vcxproj" on node 1 (default targets).
         PrepareForBuild:
-          Creating directory "cmTC_83ec2.dir\\Debug\\".
+          Creating directory "cmTC_e773b.dir\\Debug\\".
           Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
-          Creating directory "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tzcojy\\Debug\\".
-          Creating directory "cmTC_83ec2.dir\\Debug\\cmTC_83ec2.tlog\\".
+          Creating directory "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1fz174\\Debug\\".
+          Creating directory "cmTC_e773b.dir\\Debug\\cmTC_e773b.tlog\\".
         InitializeBuildStatus:
-          Creating "cmTC_83ec2.dir\\Debug\\cmTC_83ec2.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
-          Touching "cmTC_83ec2.dir\\Debug\\cmTC_83ec2.tlog\\unsuccessfulbuild".
+          Creating "cmTC_e773b.dir\\Debug\\cmTC_e773b.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_e773b.dir\\Debug\\cmTC_e773b.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Fo"cmTC_83ec2.dir\\Debug\\\\" /Fd"cmTC_83ec2.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.1\\Modules\\CMakeCXXCompilerABI.cpp"
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /Fo"cmTC_e773b.dir\\Debug\\\\" /Fd"cmTC_e773b.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.1\\Modules\\CMakeCXXCompilerABI.cpp"
           Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35211 for x64
           Copyright (C) Microsoft Corporation.  All rights reserved.
-          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Fo"cmTC_83ec2.dir\\Debug\\\\" /Fd"cmTC_83ec2.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.1\\Modules\\CMakeCXXCompilerABI.cpp"
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /Fo"cmTC_e773b.dir\\Debug\\\\" /Fd"cmTC_e773b.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.1\\Modules\\CMakeCXXCompilerABI.cpp"
           CMakeCXXCompilerABI.cpp
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tzcojy\\Debug\\cmTC_83ec2.exe" /INCREMENTAL /ILK:"cmTC_83ec2.dir\\Debug\\cmTC_83ec2.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-tzcojy/Debug/cmTC_83ec2.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-tzcojy/Debug/cmTC_83ec2.lib" /MACHINE:X64  /machine:x64 cmTC_83ec2.dir\\Debug\\CMakeCXXCompilerABI.obj
-          cmTC_83ec2.vcxproj -> B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tzcojy\\Debug\\cmTC_83ec2.exe
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1fz174\\Debug\\cmTC_e773b.exe" /INCREMENTAL /ILK:"cmTC_e773b.dir\\Debug\\cmTC_e773b.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-1fz174/Debug/cmTC_e773b.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-1fz174/Debug/cmTC_e773b.lib" /MACHINE:X64  /machine:x64 cmTC_e773b.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_e773b.vcxproj -> B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1fz174\\Debug\\cmTC_e773b.exe
         FinalizeBuildStatus:
-          Deleting file "cmTC_83ec2.dir\\Debug\\cmTC_83ec2.tlog\\unsuccessfulbuild".
-          Touching "cmTC_83ec2.dir\\Debug\\cmTC_83ec2.tlog\\cmTC_83ec2.lastbuildstate".
-        Done Building Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tzcojy\\cmTC_83ec2.vcxproj" (default targets).
+          Deleting file "cmTC_e773b.dir\\Debug\\cmTC_e773b.tlog\\unsuccessfulbuild".
+          Touching "cmTC_e773b.dir\\Debug\\cmTC_e773b.tlog\\cmTC_e773b.lastbuildstate".
+        Done Building Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1fz174\\cmTC_e773b.vcxproj" (default targets).
         
         Build succeeded.
             0 Warning(s)
             0 Error(s)
         
-        Time Elapsed 00:00:01.21
+        Time Elapsed 00:00:01.25
         
       exitCode: 0
   -
@@ -1018,7 +1017,7 @@ events:
       - "C:/Program Files/CMake/share/cmake-4.1/Modules/FetchContent.cmake:2145:EVAL:2 (__FetchContent_doPopulation)"
       - "C:/Program Files/CMake/share/cmake-4.1/Modules/FetchContent.cmake:2145 (cmake_language)"
       - "C:/Program Files/CMake/share/cmake-4.1/Modules/FetchContent.cmake:2384 (__FetchContent_Populate)"
-      - "CMakeLists.txt:17 (FetchContent_MakeAvailable)"
+      - "CMakeLists.txt:22 (FetchContent_MakeAvailable)"
     mode: "program"
     variable: "GIT_EXECUTABLE"
     description: "Git command line client"
@@ -1359,7 +1358,7 @@ events:
       The output was:
       0
       MSBuild version 17.14.14+a129329f1 for .NET Framework
-      Build started 18/08/2025 10:17:58.
+      Build started 18/08/2025 12:24:15.
       
       Project "B:\\ScranVox\\build\\CMakeFiles\\4.1.0\\CompilerIdC\\CompilerIdC.vcxproj" on node 1 (default targets).
       PrepareForBuild:
@@ -1388,7 +1387,7 @@ events:
           0 Warning(s)
           0 Error(s)
       
-      Time Elapsed 00:00:01.30
+      Time Elapsed 00:00:01.16
       
       
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
@@ -1631,50 +1630,50 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-a7h2i0"
-      binary: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-a7h2i0"
+      source: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-cj8bub"
+      binary: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-cj8bub"
     cmakeVariables:
-      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
-      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
       CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
     buildResult:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-a7h2i0'
+        Change Dir: 'B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-cj8bub'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_23435.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_f2801.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         MSBuild version 17.14.14+a129329f1 for .NET Framework
-        Build started 18/08/2025 10:18:00.
+        Build started 18/08/2025 12:24:16.
         
-        Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-a7h2i0\\cmTC_23435.vcxproj" on node 1 (default targets).
+        Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-cj8bub\\cmTC_f2801.vcxproj" on node 1 (default targets).
         PrepareForBuild:
-          Creating directory "cmTC_23435.dir\\Debug\\".
+          Creating directory "cmTC_f2801.dir\\Debug\\".
           Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
-          Creating directory "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-a7h2i0\\Debug\\".
-          Creating directory "cmTC_23435.dir\\Debug\\cmTC_23435.tlog\\".
+          Creating directory "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-cj8bub\\Debug\\".
+          Creating directory "cmTC_f2801.dir\\Debug\\cmTC_f2801.tlog\\".
         InitializeBuildStatus:
-          Creating "cmTC_23435.dir\\Debug\\cmTC_23435.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
-          Touching "cmTC_23435.dir\\Debug\\cmTC_23435.tlog\\unsuccessfulbuild".
+          Creating "cmTC_f2801.dir\\Debug\\cmTC_f2801.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_f2801.dir\\Debug\\cmTC_f2801.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_23435.dir\\Debug\\\\" /Fd"cmTC_23435.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.1\\Modules\\CMakeCCompilerABI.c"
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_f2801.dir\\Debug\\\\" /Fd"cmTC_f2801.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.1\\Modules\\CMakeCCompilerABI.c"
           Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35211 for x64
           Copyright (C) Microsoft Corporation.  All rights reserved.
-          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_23435.dir\\Debug\\\\" /Fd"cmTC_23435.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.1\\Modules\\CMakeCCompilerABI.c"
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_f2801.dir\\Debug\\\\" /Fd"cmTC_f2801.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.1\\Modules\\CMakeCCompilerABI.c"
           CMakeCCompilerABI.c
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-a7h2i0\\Debug\\cmTC_23435.exe" /INCREMENTAL /ILK:"cmTC_23435.dir\\Debug\\cmTC_23435.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-a7h2i0/Debug/cmTC_23435.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-a7h2i0/Debug/cmTC_23435.lib" /MACHINE:X64  /machine:x64 cmTC_23435.dir\\Debug\\CMakeCCompilerABI.obj
-          cmTC_23435.vcxproj -> B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-a7h2i0\\Debug\\cmTC_23435.exe
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-cj8bub\\Debug\\cmTC_f2801.exe" /INCREMENTAL /ILK:"cmTC_f2801.dir\\Debug\\cmTC_f2801.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-cj8bub/Debug/cmTC_f2801.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-cj8bub/Debug/cmTC_f2801.lib" /MACHINE:X64  /machine:x64 cmTC_f2801.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_f2801.vcxproj -> B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-cj8bub\\Debug\\cmTC_f2801.exe
         FinalizeBuildStatus:
-          Deleting file "cmTC_23435.dir\\Debug\\cmTC_23435.tlog\\unsuccessfulbuild".
-          Touching "cmTC_23435.dir\\Debug\\cmTC_23435.tlog\\cmTC_23435.lastbuildstate".
-        Done Building Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-a7h2i0\\cmTC_23435.vcxproj" (default targets).
+          Deleting file "cmTC_f2801.dir\\Debug\\cmTC_f2801.tlog\\unsuccessfulbuild".
+          Touching "cmTC_f2801.dir\\Debug\\cmTC_f2801.tlog\\cmTC_f2801.lastbuildstate".
+        Done Building Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-cj8bub\\cmTC_f2801.vcxproj" (default targets).
         
         Build succeeded.
             0 Warning(s)
             0 Error(s)
         
-        Time Elapsed 00:00:00.81
+        Time Elapsed 00:00:00.97
         
       exitCode: 0
   -
@@ -1716,51 +1715,51 @@ events:
     checks:
       - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
     directories:
-      source: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-0y2l5c"
-      binary: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-0y2l5c"
+      source: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-1c8rzd"
+      binary: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-1c8rzd"
     cmakeVariables:
-      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
-      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
       CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
       CMAKE_MODULE_PATH: "B:/ScranVox/build/_deps/glfw-src/CMake/modules"
     buildResult:
       variable: "CMAKE_HAVE_LIBC_PTHREAD"
       cached: true
       stdout: |
-        Change Dir: 'B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-0y2l5c'
+        Change Dir: 'B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-1c8rzd'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_4538b.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_d17d4.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         MSBuild version 17.14.14+a129329f1 for .NET Framework
-        Build started 18/08/2025 10:18:02.
+        Build started 18/08/2025 12:24:18.
         
-        Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0y2l5c\\cmTC_4538b.vcxproj" on node 1 (default targets).
+        Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1c8rzd\\cmTC_d17d4.vcxproj" on node 1 (default targets).
         PrepareForBuild:
-          Creating directory "cmTC_4538b.dir\\Debug\\".
+          Creating directory "cmTC_d17d4.dir\\Debug\\".
           Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
-          Creating directory "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0y2l5c\\Debug\\".
-          Creating directory "cmTC_4538b.dir\\Debug\\cmTC_4538b.tlog\\".
+          Creating directory "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1c8rzd\\Debug\\".
+          Creating directory "cmTC_d17d4.dir\\Debug\\cmTC_d17d4.tlog\\".
         InitializeBuildStatus:
-          Creating "cmTC_4538b.dir\\Debug\\cmTC_4538b.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
-          Touching "cmTC_4538b.dir\\Debug\\cmTC_4538b.tlog\\unsuccessfulbuild".
+          Creating "cmTC_d17d4.dir\\Debug\\cmTC_d17d4.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_d17d4.dir\\Debug\\cmTC_d17d4.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_4538b.dir\\Debug\\\\" /Fd"cmTC_4538b.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0y2l5c\\src.c"
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_d17d4.dir\\Debug\\\\" /Fd"cmTC_d17d4.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1c8rzd\\src.c"
           Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35211 for x64
           Copyright (C) Microsoft Corporation.  All rights reserved.
-          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_4538b.dir\\Debug\\\\" /Fd"cmTC_4538b.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0y2l5c\\src.c"
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_d17d4.dir\\Debug\\\\" /Fd"cmTC_d17d4.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1c8rzd\\src.c"
           src.c
-        B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0y2l5c\\src.c(1,10): error C1083: Cannot open include file: 'pthread.h': No such file or directory [B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0y2l5c\\cmTC_4538b.vcxproj]
-        Done Building Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0y2l5c\\cmTC_4538b.vcxproj" (default targets) -- FAILED.
+        B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1c8rzd\\src.c(1,10): error C1083: Cannot open include file: 'pthread.h': No such file or directory [B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1c8rzd\\cmTC_d17d4.vcxproj]
+        Done Building Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1c8rzd\\cmTC_d17d4.vcxproj" (default targets) -- FAILED.
         
         Build FAILED.
         
-        "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0y2l5c\\cmTC_4538b.vcxproj" (default target) (1) ->
+        "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1c8rzd\\cmTC_d17d4.vcxproj" (default target) (1) ->
         (ClCompile target) -> 
-          B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0y2l5c\\src.c(1,10): error C1083: Cannot open include file: 'pthread.h': No such file or directory [B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0y2l5c\\cmTC_4538b.vcxproj]
+          B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1c8rzd\\src.c(1,10): error C1083: Cannot open include file: 'pthread.h': No such file or directory [B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1c8rzd\\cmTC_d17d4.vcxproj]
         
             0 Warning(s)
             1 Error(s)
         
-        Time Elapsed 00:00:00.48
+        Time Elapsed 00:00:00.51
         
       exitCode: 1
   -
@@ -1773,53 +1772,53 @@ events:
     checks:
       - "Looking for pthread_create in pthreads"
     directories:
-      source: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-z1p54l"
-      binary: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-z1p54l"
+      source: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-ruwi3x"
+      binary: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-ruwi3x"
     cmakeVariables:
-      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
-      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
       CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
       CMAKE_MODULE_PATH: "B:/ScranVox/build/_deps/glfw-src/CMake/modules"
     buildResult:
       variable: "CMAKE_HAVE_PTHREADS_CREATE"
       cached: true
       stdout: |
-        Change Dir: 'B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-z1p54l'
+        Change Dir: 'B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-ruwi3x'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_40541.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_803fe.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         MSBuild version 17.14.14+a129329f1 for .NET Framework
-        Build started 18/08/2025 10:18:03.
+        Build started 18/08/2025 12:24:19.
         
-        Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-z1p54l\\cmTC_40541.vcxproj" on node 1 (default targets).
+        Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ruwi3x\\cmTC_803fe.vcxproj" on node 1 (default targets).
         PrepareForBuild:
-          Creating directory "cmTC_40541.dir\\Debug\\".
+          Creating directory "cmTC_803fe.dir\\Debug\\".
           Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
-          Creating directory "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-z1p54l\\Debug\\".
-          Creating directory "cmTC_40541.dir\\Debug\\cmTC_40541.tlog\\".
+          Creating directory "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ruwi3x\\Debug\\".
+          Creating directory "cmTC_803fe.dir\\Debug\\cmTC_803fe.tlog\\".
         InitializeBuildStatus:
-          Creating "cmTC_40541.dir\\Debug\\cmTC_40541.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
-          Touching "cmTC_40541.dir\\Debug\\cmTC_40541.tlog\\unsuccessfulbuild".
+          Creating "cmTC_803fe.dir\\Debug\\cmTC_803fe.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_803fe.dir\\Debug\\cmTC_803fe.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_40541.dir\\Debug\\\\" /Fd"cmTC_40541.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-z1p54l\\CheckFunctionExists.c"
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_803fe.dir\\Debug\\\\" /Fd"cmTC_803fe.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ruwi3x\\CheckFunctionExists.c"
           Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35211 for x64
           Copyright (C) Microsoft Corporation.  All rights reserved.
-          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_40541.dir\\Debug\\\\" /Fd"cmTC_40541.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-z1p54l\\CheckFunctionExists.c"
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_803fe.dir\\Debug\\\\" /Fd"cmTC_803fe.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ruwi3x\\CheckFunctionExists.c"
           CheckFunctionExists.c
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-z1p54l\\Debug\\cmTC_40541.exe" /INCREMENTAL /ILK:"cmTC_40541.dir\\Debug\\cmTC_40541.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-z1p54l/Debug/cmTC_40541.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-z1p54l/Debug/cmTC_40541.lib" /MACHINE:X64  /machine:x64 cmTC_40541.dir\\Debug\\CheckFunctionExists.obj
-        LINK : fatal error LNK1104: cannot open file 'pthreads.lib' [B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-z1p54l\\cmTC_40541.vcxproj]
-        Done Building Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-z1p54l\\cmTC_40541.vcxproj" (default targets) -- FAILED.
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ruwi3x\\Debug\\cmTC_803fe.exe" /INCREMENTAL /ILK:"cmTC_803fe.dir\\Debug\\cmTC_803fe.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-ruwi3x/Debug/cmTC_803fe.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-ruwi3x/Debug/cmTC_803fe.lib" /MACHINE:X64  /machine:x64 cmTC_803fe.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: cannot open file 'pthreads.lib' [B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ruwi3x\\cmTC_803fe.vcxproj]
+        Done Building Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ruwi3x\\cmTC_803fe.vcxproj" (default targets) -- FAILED.
         
         Build FAILED.
         
-        "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-z1p54l\\cmTC_40541.vcxproj" (default target) (1) ->
+        "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ruwi3x\\cmTC_803fe.vcxproj" (default target) (1) ->
         (Link target) -> 
-          LINK : fatal error LNK1104: cannot open file 'pthreads.lib' [B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-z1p54l\\cmTC_40541.vcxproj]
+          LINK : fatal error LNK1104: cannot open file 'pthreads.lib' [B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ruwi3x\\cmTC_803fe.vcxproj]
         
             0 Warning(s)
             1 Error(s)
         
-        Time Elapsed 00:00:00.61
+        Time Elapsed 00:00:00.77
         
       exitCode: 1
   -
@@ -1832,53 +1831,53 @@ events:
     checks:
       - "Looking for pthread_create in pthread"
     directories:
-      source: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-lwe2un"
-      binary: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-lwe2un"
+      source: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-pes6hh"
+      binary: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-pes6hh"
     cmakeVariables:
-      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
-      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
       CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
       CMAKE_MODULE_PATH: "B:/ScranVox/build/_deps/glfw-src/CMake/modules"
     buildResult:
       variable: "CMAKE_HAVE_PTHREAD_CREATE"
       cached: true
       stdout: |
-        Change Dir: 'B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-lwe2un'
+        Change Dir: 'B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-pes6hh'
         
-        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_98bad.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_af727.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         MSBuild version 17.14.14+a129329f1 for .NET Framework
-        Build started 18/08/2025 10:18:04.
+        Build started 18/08/2025 12:24:20.
         
-        Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lwe2un\\cmTC_98bad.vcxproj" on node 1 (default targets).
+        Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pes6hh\\cmTC_af727.vcxproj" on node 1 (default targets).
         PrepareForBuild:
-          Creating directory "cmTC_98bad.dir\\Debug\\".
+          Creating directory "cmTC_af727.dir\\Debug\\".
           Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
-          Creating directory "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lwe2un\\Debug\\".
-          Creating directory "cmTC_98bad.dir\\Debug\\cmTC_98bad.tlog\\".
+          Creating directory "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pes6hh\\Debug\\".
+          Creating directory "cmTC_af727.dir\\Debug\\cmTC_af727.tlog\\".
         InitializeBuildStatus:
-          Creating "cmTC_98bad.dir\\Debug\\cmTC_98bad.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
-          Touching "cmTC_98bad.dir\\Debug\\cmTC_98bad.tlog\\unsuccessfulbuild".
+          Creating "cmTC_af727.dir\\Debug\\cmTC_af727.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_af727.dir\\Debug\\cmTC_af727.tlog\\unsuccessfulbuild".
         ClCompile:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_98bad.dir\\Debug\\\\" /Fd"cmTC_98bad.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lwe2un\\CheckFunctionExists.c"
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_af727.dir\\Debug\\\\" /Fd"cmTC_af727.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pes6hh\\CheckFunctionExists.c"
           Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35211 for x64
           Copyright (C) Microsoft Corporation.  All rights reserved.
-          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_98bad.dir\\Debug\\\\" /Fd"cmTC_98bad.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lwe2un\\CheckFunctionExists.c"
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_af727.dir\\Debug\\\\" /Fd"cmTC_af727.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pes6hh\\CheckFunctionExists.c"
           CheckFunctionExists.c
         Link:
-          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lwe2un\\Debug\\cmTC_98bad.exe" /INCREMENTAL /ILK:"cmTC_98bad.dir\\Debug\\cmTC_98bad.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-lwe2un/Debug/cmTC_98bad.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-lwe2un/Debug/cmTC_98bad.lib" /MACHINE:X64  /machine:x64 cmTC_98bad.dir\\Debug\\CheckFunctionExists.obj
-        LINK : fatal error LNK1104: cannot open file 'pthread.lib' [B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lwe2un\\cmTC_98bad.vcxproj]
-        Done Building Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lwe2un\\cmTC_98bad.vcxproj" (default targets) -- FAILED.
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pes6hh\\Debug\\cmTC_af727.exe" /INCREMENTAL /ILK:"cmTC_af727.dir\\Debug\\cmTC_af727.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-pes6hh/Debug/cmTC_af727.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-pes6hh/Debug/cmTC_af727.lib" /MACHINE:X64  /machine:x64 cmTC_af727.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: cannot open file 'pthread.lib' [B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pes6hh\\cmTC_af727.vcxproj]
+        Done Building Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pes6hh\\cmTC_af727.vcxproj" (default targets) -- FAILED.
         
         Build FAILED.
         
-        "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lwe2un\\cmTC_98bad.vcxproj" (default target) (1) ->
+        "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pes6hh\\cmTC_af727.vcxproj" (default target) (1) ->
         (Link target) -> 
-          LINK : fatal error LNK1104: cannot open file 'pthread.lib' [B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lwe2un\\cmTC_98bad.vcxproj]
+          LINK : fatal error LNK1104: cannot open file 'pthread.lib' [B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-pes6hh\\cmTC_af727.vcxproj]
         
             0 Warning(s)
             1 Error(s)
         
-        Time Elapsed 00:00:00.61
+        Time Elapsed 00:00:00.83
         
       exitCode: 1
   -
@@ -2039,10 +2038,6 @@ events:
         - "C:/Program Files (x86)"
         - "C:/Program Files/CMake"
         - "C:/Program Files (x86)/VoxelEngine"
-...
-
----
-events:
   -
     kind: "find-v1"
     backtrace:

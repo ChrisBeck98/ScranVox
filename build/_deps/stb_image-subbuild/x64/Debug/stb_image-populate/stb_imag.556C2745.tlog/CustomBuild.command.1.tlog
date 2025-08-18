@@ -1,0 +1,150 @@
+^B:\SCRANVOX\BUILD\_DEPS\STB_IMAGE-SUBBUILD\CMAKEFILES\E6755B4F450C7350130834B79A0849D5\STB_IMAGE-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P B:/ScranVox/build/_deps/stb_image-subbuild/stb_image-populate-prefix/tmp/stb_image-populate-mkdirs.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch B:/ScranVox/build/_deps/stb_image-subbuild/stb_image-populate-prefix/src/stb_image-populate-stamp/Debug/stb_image-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\STB_IMAGE-SUBBUILD\CMAKEFILES\E6755B4F450C7350130834B79A0849D5\STB_IMAGE-POPULATE-DOWNLOAD.RULE
+setlocal
+cd B:\ScranVox\build\_deps
+if %errorlevel% neq 0 goto :cmEnd
+B:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P B:/ScranVox/build/_deps/stb_image-subbuild/stb_image-populate-prefix/tmp/stb_image-populate-gitclone.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch B:/ScranVox/build/_deps/stb_image-subbuild/stb_image-populate-prefix/src/stb_image-populate-stamp/Debug/stb_image-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\STB_IMAGE-SUBBUILD\CMAKEFILES\E6755B4F450C7350130834B79A0849D5\STB_IMAGE-POPULATE-UPDATE.RULE
+setlocal
+cd B:\ScranVox\build\_deps\stb_image-src
+if %errorlevel% neq 0 goto :cmEnd
+B:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P B:/ScranVox/build/_deps/stb_image-subbuild/stb_image-populate-prefix/tmp/stb_image-populate-gitupdate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\STB_IMAGE-SUBBUILD\CMAKEFILES\E6755B4F450C7350130834B79A0849D5\STB_IMAGE-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch B:/ScranVox/build/_deps/stb_image-subbuild/stb_image-populate-prefix/src/stb_image-populate-stamp/Debug/stb_image-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\STB_IMAGE-SUBBUILD\CMAKEFILES\E6755B4F450C7350130834B79A0849D5\STB_IMAGE-POPULATE-CONFIGURE.RULE
+setlocal
+cd B:\ScranVox\build\_deps\stb_image-build
+if %errorlevel% neq 0 goto :cmEnd
+B:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch B:/ScranVox/build/_deps/stb_image-subbuild/stb_image-populate-prefix/src/stb_image-populate-stamp/Debug/stb_image-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\STB_IMAGE-SUBBUILD\CMAKEFILES\E6755B4F450C7350130834B79A0849D5\STB_IMAGE-POPULATE-BUILD.RULE
+setlocal
+cd B:\ScranVox\build\_deps\stb_image-build
+if %errorlevel% neq 0 goto :cmEnd
+B:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch B:/ScranVox/build/_deps/stb_image-subbuild/stb_image-populate-prefix/src/stb_image-populate-stamp/Debug/stb_image-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\STB_IMAGE-SUBBUILD\CMAKEFILES\E6755B4F450C7350130834B79A0849D5\STB_IMAGE-POPULATE-INSTALL.RULE
+setlocal
+cd B:\ScranVox\build\_deps\stb_image-build
+if %errorlevel% neq 0 goto :cmEnd
+B:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch B:/ScranVox/build/_deps/stb_image-subbuild/stb_image-populate-prefix/src/stb_image-populate-stamp/Debug/stb_image-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\STB_IMAGE-SUBBUILD\CMAKEFILES\E6755B4F450C7350130834B79A0849D5\STB_IMAGE-POPULATE-TEST.RULE
+setlocal
+cd B:\ScranVox\build\_deps\stb_image-build
+if %errorlevel% neq 0 goto :cmEnd
+B:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch B:/ScranVox/build/_deps/stb_image-subbuild/stb_image-populate-prefix/src/stb_image-populate-stamp/Debug/stb_image-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\STB_IMAGE-SUBBUILD\CMAKEFILES\9D23D0787384C74F1600C2F9D1DB739D\STB_IMAGE-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory B:/ScranVox/build/_deps/stb_image-subbuild/CMakeFiles/Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch B:/ScranVox/build/_deps/stb_image-subbuild/CMakeFiles/Debug/stb_image-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch B:/ScranVox/build/_deps/stb_image-subbuild/stb_image-populate-prefix/src/stb_image-populate-stamp/Debug/stb_image-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\STB_IMAGE-SUBBUILD\CMAKEFILES\0A98B11729F3F67B62C4D99D9DE29D32\STB_IMAGE-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\STB_IMAGE-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SB:/ScranVox/build/_deps/stb_image-subbuild -BB:/ScranVox/build/_deps/stb_image-subbuild --check-stamp-file B:/ScranVox/build/_deps/stb_image-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

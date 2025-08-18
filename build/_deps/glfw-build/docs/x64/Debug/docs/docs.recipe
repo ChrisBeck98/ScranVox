@@ -5,7 +5,7 @@
       <FullPath>B:\ScranVox\build\x64\Debug\ZERO_CHECK</FullPath>
     </ProjectOutput>
     <ProjectOutput>
-      <FullPath>B:\ScranVox\build\x64\Debug\docs</FullPath>
+      <FullPath>B:\ScranVox\build\_deps\glfw-build\docs\x64\Debug\docs</FullPath>
     </ProjectOutput>
   </ProjectOutputs>
   <ContentFiles />
