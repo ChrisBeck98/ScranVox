@@ -1,0 +1,10 @@
+^B:\SCRANVOX\BUILD\_DEPS\GLFW-SUBBUILD\CMAKEFILES\15ACB3096E8D8756A4E4577C01871915\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SB:/ScranVox/build/_deps/glfw-subbuild -BB:/ScranVox/build/_deps/glfw-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file B:/ScranVox/build/_deps/glfw-subbuild/glfw-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

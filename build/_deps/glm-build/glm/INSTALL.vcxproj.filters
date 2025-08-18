@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="B:\ScranVox\build\CMakeFiles\a9cb60ed2c455b4a9d88c8fa8f02d4e0\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{DA134E3A-B050-39A5-B073-FA0167B4BD45}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

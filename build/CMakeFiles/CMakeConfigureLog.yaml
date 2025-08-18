@@ -1,0 +1,2713 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.22631 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "B:\\Python\\Scripts\\"
+        - "B:\\Python\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\120\\Tools\\Binn\\"
+        - "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0"
+        - "C:\\Users\\christopher.beck\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\Scripts"
+        - "C:\\Program Files\\PuTTY\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\doxygen\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\scoop\\shims"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Ollama"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      MSBuild version 17.14.14+a129329f1 for .NET Framework
+      Build started 18/08/2025 10:17:43.
+      
+      Project "B:\\ScranVox\\build\\CMakeFiles\\4.1.0\\CompilerIdCXX\\CompilerIdCXX.vcxproj" on node 1 (default targets).
+      PrepareForBuild:
+        Creating directory "Debug\\".
+        Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+        Creating directory "Debug\\CompilerIdCXX.tlog\\".
+      InitializeBuildStatus:
+        Creating "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+        Touching "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> B:\\ScranVox\\build\\CMakeFiles\\4.1.0\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Deleting file "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+        Touching "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate".
+      Done Building Project "B:\\ScranVox\\build\\CMakeFiles\\4.1.0\\CompilerIdCXX\\CompilerIdCXX.vcxproj" (default targets).
+      
+      Build succeeded.
+          0 Warning(s)
+          0 Error(s)
+      
+      Time Elapsed 00:00:01.50
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        B:/ScranVox/build/CMakeFiles/4.1.0/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "B:/Python/Scripts/"
+      - "B:/Python/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/"
+      - "C:/Program Files/PuTTY/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/doxygen/bin/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/scoop/shims/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Roaming/npm/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Ollama/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "B:\\Python\\Scripts\\"
+        - "B:\\Python\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\120\\Tools\\Binn\\"
+        - "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0"
+        - "C:\\Users\\christopher.beck\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\Scripts"
+        - "C:\\Program Files\\PuTTY\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\doxygen\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\scoop\\shims"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Ollama"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "B:/Python/Scripts/"
+      - "B:/Python/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/"
+      - "C:/Program Files/PuTTY/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/doxygen/bin/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/scoop/shims/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Roaming/npm/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Ollama/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link"
+      - "B:/Python/Scripts/lld-link.com"
+      - "B:/Python/Scripts/lld-link.exe"
+      - "B:/Python/Scripts/lld-link"
+      - "B:/Python/lld-link.com"
+      - "B:/Python/lld-link.exe"
+      - "B:/Python/lld-link"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/lld-link"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/lld-link.com"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/lld-link.exe"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/lld-link"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/lld-link.com"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/lld-link.exe"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/lld-link"
+      - "C:/Program Files/PuTTY/lld-link.com"
+      - "C:/Program Files/PuTTY/lld-link.exe"
+      - "C:/Program Files/PuTTY/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/nodejs/lld-link.com"
+      - "C:/Program Files/nodejs/lld-link.exe"
+      - "C:/Program Files/nodejs/lld-link"
+      - "C:/ProgramData/chocolatey/bin/lld-link.com"
+      - "C:/ProgramData/chocolatey/bin/lld-link.exe"
+      - "C:/ProgramData/chocolatey/bin/lld-link"
+      - "C:/Program Files/doxygen/bin/lld-link.com"
+      - "C:/Program Files/doxygen/bin/lld-link.exe"
+      - "C:/Program Files/doxygen/bin/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/Scripts/lld-link.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/Scripts/lld-link.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/Scripts/lld-link"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/lld-link.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/lld-link.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/lld-link"
+      - "C:/Users/Christopher.Beck.SML-GROUP/scoop/shims/lld-link.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/scoop/shims/lld-link.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/scoop/shims/lld-link"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Roaming/npm/lld-link.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Roaming/npm/lld-link.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Roaming/npm/lld-link"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Ollama/lld-link.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Ollama/lld-link.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Ollama/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "B:\\Python\\Scripts\\"
+        - "B:\\Python\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\120\\Tools\\Binn\\"
+        - "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0"
+        - "C:\\Users\\christopher.beck\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\Scripts"
+        - "C:\\Program Files\\PuTTY\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\doxygen\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\scoop\\shims"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Ollama"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "B:/Python/Scripts/"
+      - "B:/Python/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/"
+      - "C:/Program Files/PuTTY/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/doxygen/bin/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/scoop/shims/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Roaming/npm/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Ollama/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "B:\\Python\\Scripts\\"
+        - "B:\\Python\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\120\\Tools\\Binn\\"
+        - "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0"
+        - "C:\\Users\\christopher.beck\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\Scripts"
+        - "C:\\Program Files\\PuTTY\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\doxygen\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\scoop\\shims"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Ollama"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mt"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "B:/Python/Scripts/"
+      - "B:/Python/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/"
+      - "C:/Program Files/PuTTY/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/doxygen/bin/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/scoop/shims/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Roaming/npm/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Ollama/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/mt.com"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/mt.exe"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/mt"
+      - "B:/Python/Scripts/mt.com"
+      - "B:/Python/Scripts/mt.exe"
+      - "B:/Python/Scripts/mt"
+      - "B:/Python/mt.com"
+      - "B:/Python/mt.exe"
+      - "B:/Python/mt"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/mt.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/mt.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/mt"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt"
+      - "C:/Windows/System32/mt.com"
+      - "C:/Windows/System32/mt.exe"
+      - "C:/Windows/System32/mt"
+      - "C:/Windows/mt.com"
+      - "C:/Windows/mt.exe"
+      - "C:/Windows/mt"
+      - "C:/Windows/System32/wbem/mt.com"
+      - "C:/Windows/System32/wbem/mt.exe"
+      - "C:/Windows/System32/wbem/mt"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt"
+      - "C:/Windows/System32/OpenSSH/mt.com"
+      - "C:/Windows/System32/OpenSSH/mt.exe"
+      - "C:/Windows/System32/OpenSSH/mt"
+      - "C:/Program Files/dotnet/mt.com"
+      - "C:/Program Files/dotnet/mt.exe"
+      - "C:/Program Files/dotnet/mt"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/mt.com"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/mt.exe"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/mt"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/mt.com"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/mt.exe"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/mt"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/mt.com"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/mt.exe"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/mt"
+      - "C:/Program Files/PuTTY/mt.com"
+      - "C:/Program Files/PuTTY/mt.exe"
+      - "C:/Program Files/PuTTY/mt"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/mt.com"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/mt.exe"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/mt"
+      - "C:/Program Files/Git/cmd/mt.com"
+      - "C:/Program Files/Git/cmd/mt.exe"
+      - "C:/Program Files/Git/cmd/mt"
+      - "C:/Program Files/nodejs/mt.com"
+      - "C:/Program Files/nodejs/mt.exe"
+      - "C:/Program Files/nodejs/mt"
+      - "C:/ProgramData/chocolatey/bin/mt.com"
+      - "C:/ProgramData/chocolatey/bin/mt.exe"
+      - "C:/ProgramData/chocolatey/bin/mt"
+      - "C:/Program Files/doxygen/bin/mt.com"
+      - "C:/Program Files/doxygen/bin/mt.exe"
+      - "C:/Program Files/doxygen/bin/mt"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt"
+      - "C:/Program Files/CMake/bin/mt.com"
+      - "C:/Program Files/CMake/bin/mt.exe"
+      - "C:/Program Files/CMake/bin/mt"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/Scripts/mt.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/Scripts/mt.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/Scripts/mt"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/mt.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/mt.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/mt"
+      - "C:/Users/Christopher.Beck.SML-GROUP/scoop/shims/mt.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/scoop/shims/mt.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/scoop/shims/mt"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Microsoft/WindowsApps/mt.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Microsoft/WindowsApps/mt.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Microsoft/WindowsApps/mt"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Microsoft VS Code/bin/mt.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Microsoft VS Code/bin/mt.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Microsoft VS Code/bin/mt"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Roaming/npm/mt.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Roaming/npm/mt.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Roaming/npm/mt"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Ollama/mt.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Ollama/mt.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Ollama/mt"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "B:\\Python\\Scripts\\"
+        - "B:\\Python\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\120\\Tools\\Binn\\"
+        - "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0"
+        - "C:\\Users\\christopher.beck\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\Scripts"
+        - "C:\\Program Files\\PuTTY\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\doxygen\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\scoop\\shims"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Ollama"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lib"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "B:/Python/Scripts/"
+      - "B:/Python/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/"
+      - "C:/Program Files/PuTTY/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/doxygen/bin/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/scoop/shims/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Roaming/npm/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Ollama/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lib.com"
+    found: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lib.exe"
+    search_context:
+      ENV{PATH}:
+        - "B:\\Python\\Scripts\\"
+        - "B:\\Python\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\120\\Tools\\Binn\\"
+        - "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0"
+        - "C:\\Users\\christopher.beck\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\Scripts"
+        - "C:\\Program Files\\PuTTY\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\doxygen\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\scoop\\shims"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Ollama"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/Platform/Windows-MSVC.cmake:574 (enable_language)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/Platform/Windows-MSVC.cmake:547 (__windows_compiler_msvc_enable_rc)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/Platform/Windows-MSVC-CXX.cmake:6 (__windows_compiler_msvc)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCXXInformation.cmake:48 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rc"
+    candidate_directories:
+      - "B:/Python/Scripts/"
+      - "B:/Python/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/"
+      - "C:/Program Files/PuTTY/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/doxygen/bin/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/scoop/shims/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Roaming/npm/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Ollama/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/VoxelEngine/bin/"
+      - "C:/Program Files (x86)/VoxelEngine/sbin/"
+      - "C:/Program Files (x86)/VoxelEngine/"
+    searched_directories:
+      - "B:/Python/Scripts/rc.com"
+      - "B:/Python/Scripts/rc.exe"
+      - "B:/Python/Scripts/rc"
+      - "B:/Python/rc.com"
+      - "B:/Python/rc.exe"
+      - "B:/Python/rc"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/rc.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/rc.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/rc"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc"
+      - "C:/Windows/System32/rc.com"
+      - "C:/Windows/System32/rc.exe"
+      - "C:/Windows/System32/rc"
+      - "C:/Windows/rc.com"
+      - "C:/Windows/rc.exe"
+      - "C:/Windows/rc"
+      - "C:/Windows/System32/wbem/rc.com"
+      - "C:/Windows/System32/wbem/rc.exe"
+      - "C:/Windows/System32/wbem/rc"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc"
+      - "C:/Windows/System32/OpenSSH/rc.com"
+      - "C:/Windows/System32/OpenSSH/rc.exe"
+      - "C:/Windows/System32/OpenSSH/rc"
+      - "C:/Program Files/dotnet/rc.com"
+      - "C:/Program Files/dotnet/rc.exe"
+      - "C:/Program Files/dotnet/rc"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/rc.com"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/rc.exe"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/rc"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/rc.com"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/rc.exe"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/rc"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/rc.com"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/rc.exe"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/rc"
+      - "C:/Program Files/PuTTY/rc.com"
+      - "C:/Program Files/PuTTY/rc.exe"
+      - "C:/Program Files/PuTTY/rc"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/rc.com"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/rc.exe"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/rc"
+      - "C:/Program Files/Git/cmd/rc.com"
+      - "C:/Program Files/Git/cmd/rc.exe"
+      - "C:/Program Files/Git/cmd/rc"
+      - "C:/Program Files/nodejs/rc.com"
+      - "C:/Program Files/nodejs/rc.exe"
+      - "C:/Program Files/nodejs/rc"
+      - "C:/ProgramData/chocolatey/bin/rc.com"
+      - "C:/ProgramData/chocolatey/bin/rc.exe"
+      - "C:/ProgramData/chocolatey/bin/rc"
+      - "C:/Program Files/doxygen/bin/rc.com"
+      - "C:/Program Files/doxygen/bin/rc.exe"
+      - "C:/Program Files/doxygen/bin/rc"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc"
+      - "C:/Program Files/CMake/bin/rc.com"
+      - "C:/Program Files/CMake/bin/rc.exe"
+      - "C:/Program Files/CMake/bin/rc"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/Scripts/rc.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/Scripts/rc.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/Scripts/rc"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/rc.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/rc.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/rc"
+      - "C:/Users/Christopher.Beck.SML-GROUP/scoop/shims/rc.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/scoop/shims/rc.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/scoop/shims/rc"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Microsoft/WindowsApps/rc.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Microsoft/WindowsApps/rc.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Microsoft/WindowsApps/rc"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Microsoft VS Code/bin/rc.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Microsoft VS Code/bin/rc.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Microsoft VS Code/bin/rc"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Roaming/npm/rc.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Roaming/npm/rc.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Roaming/npm/rc"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Ollama/rc.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Ollama/rc.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Ollama/rc"
+      - "C:/Program Files/bin/rc.com"
+      - "C:/Program Files/bin/rc.exe"
+      - "C:/Program Files/bin/rc"
+      - "C:/Program Files/sbin/rc.com"
+      - "C:/Program Files/sbin/rc.exe"
+      - "C:/Program Files/sbin/rc"
+      - "C:/Program Files/rc.com"
+      - "C:/Program Files/rc.exe"
+      - "C:/Program Files/rc"
+      - "C:/Program Files (x86)/bin/rc.com"
+      - "C:/Program Files (x86)/bin/rc.exe"
+      - "C:/Program Files (x86)/bin/rc"
+      - "C:/Program Files (x86)/sbin/rc.com"
+      - "C:/Program Files (x86)/sbin/rc.exe"
+      - "C:/Program Files (x86)/sbin/rc"
+      - "C:/Program Files (x86)/rc.com"
+      - "C:/Program Files (x86)/rc.exe"
+      - "C:/Program Files (x86)/rc"
+      - "C:/Program Files/CMake/bin/rc.com"
+      - "C:/Program Files/CMake/bin/rc.exe"
+      - "C:/Program Files/CMake/bin/rc"
+      - "C:/Program Files/CMake/sbin/rc.com"
+      - "C:/Program Files/CMake/sbin/rc.exe"
+      - "C:/Program Files/CMake/sbin/rc"
+      - "C:/Program Files/CMake/rc.com"
+      - "C:/Program Files/CMake/rc.exe"
+      - "C:/Program Files/CMake/rc"
+      - "C:/Program Files (x86)/VoxelEngine/bin/rc.com"
+      - "C:/Program Files (x86)/VoxelEngine/bin/rc.exe"
+      - "C:/Program Files (x86)/VoxelEngine/bin/rc"
+      - "C:/Program Files (x86)/VoxelEngine/sbin/rc.com"
+      - "C:/Program Files (x86)/VoxelEngine/sbin/rc.exe"
+      - "C:/Program Files (x86)/VoxelEngine/sbin/rc"
+      - "C:/Program Files (x86)/VoxelEngine/rc.com"
+      - "C:/Program Files (x86)/VoxelEngine/rc.exe"
+      - "C:/Program Files (x86)/VoxelEngine/rc"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "B:\\Python\\Scripts\\"
+        - "B:\\Python\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\120\\Tools\\Binn\\"
+        - "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0"
+        - "C:\\Users\\christopher.beck\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\Scripts"
+        - "C:\\Program Files\\PuTTY\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\doxygen\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\scoop\\shims"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Ollama"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/VoxelEngine"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/VoxelEngine"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-tzcojy"
+      binary: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-tzcojy"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-tzcojy'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_83ec2.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.14+a129329f1 for .NET Framework
+        Build started 18/08/2025 10:17:46.
+        
+        Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tzcojy\\cmTC_83ec2.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_83ec2.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tzcojy\\Debug\\".
+          Creating directory "cmTC_83ec2.dir\\Debug\\cmTC_83ec2.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_83ec2.dir\\Debug\\cmTC_83ec2.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_83ec2.dir\\Debug\\cmTC_83ec2.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Fo"cmTC_83ec2.dir\\Debug\\\\" /Fd"cmTC_83ec2.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.1\\Modules\\CMakeCXXCompilerABI.cpp"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35211 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Fo"cmTC_83ec2.dir\\Debug\\\\" /Fd"cmTC_83ec2.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.1\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tzcojy\\Debug\\cmTC_83ec2.exe" /INCREMENTAL /ILK:"cmTC_83ec2.dir\\Debug\\cmTC_83ec2.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-tzcojy/Debug/cmTC_83ec2.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-tzcojy/Debug/cmTC_83ec2.lib" /MACHINE:X64  /machine:x64 cmTC_83ec2.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_83ec2.vcxproj -> B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tzcojy\\Debug\\cmTC_83ec2.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_83ec2.dir\\Debug\\cmTC_83ec2.tlog\\unsuccessfulbuild".
+          Touching "cmTC_83ec2.dir\\Debug\\cmTC_83ec2.tlog\\cmTC_83ec2.lastbuildstate".
+        Done Building Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tzcojy\\cmTC_83ec2.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:01.21
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'CXX': C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/Internal/CMakeDetermineLinkerId.cmake:36 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.44.35211.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindGit.cmake:86 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FetchContent.cmake:1874 (find_package)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FetchContent.cmake:1609 (__FetchContent_populateSubbuild)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FetchContent.cmake:2145:EVAL:2 (__FetchContent_doPopulation)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FetchContent.cmake:2145 (cmake_language)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FetchContent.cmake:2384 (__FetchContent_Populate)"
+      - "CMakeLists.txt:17 (FetchContent_MakeAvailable)"
+    mode: "program"
+    variable: "GIT_EXECUTABLE"
+    description: "Git command line client"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "git.cmd"
+      - "git"
+    candidate_directories:
+      - "B:/Python/Scripts/"
+      - "B:/Python/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/"
+      - "C:/Program Files/PuTTY/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/doxygen/bin/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/scoop/shims/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Roaming/npm/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Ollama/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/VoxelEngine/bin/"
+      - "C:/Program Files (x86)/VoxelEngine/sbin/"
+      - "C:/Program Files (x86)/VoxelEngine/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Atlassian/SourceTree/git_local/bin/"
+    searched_directories:
+      - "B:/Python/Scripts/git.cmd.com"
+      - "B:/Python/Scripts/git.cmd.exe"
+      - "B:/Python/Scripts/git.cmd"
+      - "B:/Python/git.cmd.com"
+      - "B:/Python/git.cmd.exe"
+      - "B:/Python/git.cmd"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/git.cmd.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/git.cmd.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/git.cmd"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/git.cmd.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/git.cmd.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/git.cmd"
+      - "C:/Windows/System32/git.cmd.com"
+      - "C:/Windows/System32/git.cmd.exe"
+      - "C:/Windows/System32/git.cmd"
+      - "C:/Windows/git.cmd.com"
+      - "C:/Windows/git.cmd.exe"
+      - "C:/Windows/git.cmd"
+      - "C:/Windows/System32/wbem/git.cmd.com"
+      - "C:/Windows/System32/wbem/git.cmd.exe"
+      - "C:/Windows/System32/wbem/git.cmd"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git.cmd.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git.cmd.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git.cmd"
+      - "C:/Windows/System32/OpenSSH/git.cmd.com"
+      - "C:/Windows/System32/OpenSSH/git.cmd.exe"
+      - "C:/Windows/System32/OpenSSH/git.cmd"
+      - "C:/Program Files/dotnet/git.cmd.com"
+      - "C:/Program Files/dotnet/git.cmd.exe"
+      - "C:/Program Files/dotnet/git.cmd"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/git.cmd.com"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/git.cmd.exe"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/git.cmd"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/git.cmd.com"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/git.cmd.exe"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/git.cmd"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/git.cmd.com"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/git.cmd.exe"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/git.cmd"
+      - "C:/Program Files/PuTTY/git.cmd.com"
+      - "C:/Program Files/PuTTY/git.cmd.exe"
+      - "C:/Program Files/PuTTY/git.cmd"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/git.cmd.com"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/git.cmd.exe"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/git.cmd"
+      - "C:/Program Files/Git/cmd/git.cmd.com"
+      - "C:/Program Files/Git/cmd/git.cmd.exe"
+      - "C:/Program Files/Git/cmd/git.cmd"
+      - "C:/Program Files/nodejs/git.cmd.com"
+      - "C:/Program Files/nodejs/git.cmd.exe"
+      - "C:/Program Files/nodejs/git.cmd"
+      - "C:/ProgramData/chocolatey/bin/git.cmd.com"
+      - "C:/ProgramData/chocolatey/bin/git.cmd.exe"
+      - "C:/ProgramData/chocolatey/bin/git.cmd"
+      - "C:/Program Files/doxygen/bin/git.cmd.com"
+      - "C:/Program Files/doxygen/bin/git.cmd.exe"
+      - "C:/Program Files/doxygen/bin/git.cmd"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/git.cmd.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/git.cmd.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/git.cmd"
+      - "C:/Program Files/CMake/bin/git.cmd.com"
+      - "C:/Program Files/CMake/bin/git.cmd.exe"
+      - "C:/Program Files/CMake/bin/git.cmd"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/Scripts/git.cmd.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/Scripts/git.cmd.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/Scripts/git.cmd"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/git.cmd.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/git.cmd.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/git.cmd"
+      - "C:/Users/Christopher.Beck.SML-GROUP/scoop/shims/git.cmd.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/scoop/shims/git.cmd.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/scoop/shims/git.cmd"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Microsoft/WindowsApps/git.cmd.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Microsoft/WindowsApps/git.cmd.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Microsoft/WindowsApps/git.cmd"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Microsoft VS Code/bin/git.cmd.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Microsoft VS Code/bin/git.cmd.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Microsoft VS Code/bin/git.cmd"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Roaming/npm/git.cmd.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Roaming/npm/git.cmd.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Roaming/npm/git.cmd"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Ollama/git.cmd.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Ollama/git.cmd.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Ollama/git.cmd"
+      - "C:/Program Files/bin/git.cmd.com"
+      - "C:/Program Files/bin/git.cmd.exe"
+      - "C:/Program Files/bin/git.cmd"
+      - "C:/Program Files/sbin/git.cmd.com"
+      - "C:/Program Files/sbin/git.cmd.exe"
+      - "C:/Program Files/sbin/git.cmd"
+      - "C:/Program Files/git.cmd.com"
+      - "C:/Program Files/git.cmd.exe"
+      - "C:/Program Files/git.cmd"
+      - "C:/Program Files (x86)/bin/git.cmd.com"
+      - "C:/Program Files (x86)/bin/git.cmd.exe"
+      - "C:/Program Files (x86)/bin/git.cmd"
+      - "C:/Program Files (x86)/sbin/git.cmd.com"
+      - "C:/Program Files (x86)/sbin/git.cmd.exe"
+      - "C:/Program Files (x86)/sbin/git.cmd"
+      - "C:/Program Files (x86)/git.cmd.com"
+      - "C:/Program Files (x86)/git.cmd.exe"
+      - "C:/Program Files (x86)/git.cmd"
+      - "C:/Program Files/CMake/bin/git.cmd.com"
+      - "C:/Program Files/CMake/bin/git.cmd.exe"
+      - "C:/Program Files/CMake/bin/git.cmd"
+      - "C:/Program Files/CMake/sbin/git.cmd.com"
+      - "C:/Program Files/CMake/sbin/git.cmd.exe"
+      - "C:/Program Files/CMake/sbin/git.cmd"
+      - "C:/Program Files/CMake/git.cmd.com"
+      - "C:/Program Files/CMake/git.cmd.exe"
+      - "C:/Program Files/CMake/git.cmd"
+      - "C:/Program Files (x86)/VoxelEngine/bin/git.cmd.com"
+      - "C:/Program Files (x86)/VoxelEngine/bin/git.cmd.exe"
+      - "C:/Program Files (x86)/VoxelEngine/bin/git.cmd"
+      - "C:/Program Files (x86)/VoxelEngine/sbin/git.cmd.com"
+      - "C:/Program Files (x86)/VoxelEngine/sbin/git.cmd.exe"
+      - "C:/Program Files (x86)/VoxelEngine/sbin/git.cmd"
+      - "C:/Program Files (x86)/VoxelEngine/git.cmd.com"
+      - "C:/Program Files (x86)/VoxelEngine/git.cmd.exe"
+      - "C:/Program Files (x86)/VoxelEngine/git.cmd"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Atlassian/SourceTree/git_local/bin/git.cmd.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Atlassian/SourceTree/git_local/bin/git.cmd.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Atlassian/SourceTree/git_local/bin/git.cmd"
+      - "B:/Python/Scripts/git.com"
+      - "B:/Python/Scripts/git.exe"
+      - "B:/Python/Scripts/git"
+      - "B:/Python/git.com"
+      - "B:/Python/git.exe"
+      - "B:/Python/git"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/git.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/git.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/git"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/git.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/git.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/git"
+      - "C:/Windows/System32/git.com"
+      - "C:/Windows/System32/git.exe"
+      - "C:/Windows/System32/git"
+      - "C:/Windows/git.com"
+      - "C:/Windows/git.exe"
+      - "C:/Windows/git"
+      - "C:/Windows/System32/wbem/git.com"
+      - "C:/Windows/System32/wbem/git.exe"
+      - "C:/Windows/System32/wbem/git"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/git"
+      - "C:/Windows/System32/OpenSSH/git.com"
+      - "C:/Windows/System32/OpenSSH/git.exe"
+      - "C:/Windows/System32/OpenSSH/git"
+      - "C:/Program Files/dotnet/git.com"
+      - "C:/Program Files/dotnet/git.exe"
+      - "C:/Program Files/dotnet/git"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/git.com"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/git.exe"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/git"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/git.com"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/git.exe"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/git"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/git.com"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/git.exe"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/git"
+      - "C:/Program Files/PuTTY/git.com"
+      - "C:/Program Files/PuTTY/git.exe"
+      - "C:/Program Files/PuTTY/git"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/git.com"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/git.exe"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/git"
+      - "C:/Program Files/Git/cmd/git.com"
+    found: "C:/Program Files/Git/cmd/git.exe"
+    search_context:
+      ENV{PATH}:
+        - "B:\\Python\\Scripts\\"
+        - "B:\\Python\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\120\\Tools\\Binn\\"
+        - "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0"
+        - "C:\\Users\\christopher.beck\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\Scripts"
+        - "C:\\Program Files\\PuTTY\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\doxygen\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\scoop\\shims"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Ollama"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/VoxelEngine"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/VoxelEngine"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "build/_deps/glfw-src/CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "B:\\Python\\Scripts\\"
+        - "B:\\Python\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\120\\Tools\\Binn\\"
+        - "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0"
+        - "C:\\Users\\christopher.beck\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\Scripts"
+        - "C:\\Program Files\\PuTTY\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\doxygen\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\scoop\\shims"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Ollama"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/VoxelEngine"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/VoxelEngine"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "build/_deps/glfw-src/CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      MSBuild version 17.14.14+a129329f1 for .NET Framework
+      Build started 18/08/2025 10:17:58.
+      
+      Project "B:\\ScranVox\\build\\CMakeFiles\\4.1.0\\CompilerIdC\\CompilerIdC.vcxproj" on node 1 (default targets).
+      PrepareForBuild:
+        Creating directory "Debug\\".
+        Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+        Creating directory "Debug\\CompilerIdC.tlog\\".
+      InitializeBuildStatus:
+        Creating "Debug\\CompilerIdC.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+        Touching "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> B:\\ScranVox\\build\\CMakeFiles\\4.1.0\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Deleting file "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
+        Touching "Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate".
+      Done Building Project "B:\\ScranVox\\build\\CMakeFiles\\4.1.0\\CompilerIdC\\CompilerIdC.vcxproj" (default targets).
+      
+      Build succeeded.
+          0 Warning(s)
+          0 Error(s)
+      
+      Time Elapsed 00:00:01.30
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        B:/ScranVox/build/CMakeFiles/4.1.0/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "build/_deps/glfw-src/CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "B:/Python/Scripts/"
+      - "B:/Python/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/"
+      - "C:/Program Files/PuTTY/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/doxygen/bin/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/scoop/shims/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Roaming/npm/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Ollama/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/VoxelEngine/bin/"
+      - "C:/Program Files (x86)/VoxelEngine/sbin/"
+      - "C:/Program Files (x86)/VoxelEngine/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link"
+      - "B:/Python/Scripts/lld-link.com"
+      - "B:/Python/Scripts/lld-link.exe"
+      - "B:/Python/Scripts/lld-link"
+      - "B:/Python/lld-link.com"
+      - "B:/Python/lld-link.exe"
+      - "B:/Python/lld-link"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/lld-link"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/lld-link.com"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/lld-link.exe"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/lld-link"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/lld-link.com"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/lld-link.exe"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/lld-link"
+      - "C:/Program Files/PuTTY/lld-link.com"
+      - "C:/Program Files/PuTTY/lld-link.exe"
+      - "C:/Program Files/PuTTY/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/nodejs/lld-link.com"
+      - "C:/Program Files/nodejs/lld-link.exe"
+      - "C:/Program Files/nodejs/lld-link"
+      - "C:/ProgramData/chocolatey/bin/lld-link.com"
+      - "C:/ProgramData/chocolatey/bin/lld-link.exe"
+      - "C:/ProgramData/chocolatey/bin/lld-link"
+      - "C:/Program Files/doxygen/bin/lld-link.com"
+      - "C:/Program Files/doxygen/bin/lld-link.exe"
+      - "C:/Program Files/doxygen/bin/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/Scripts/lld-link.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/Scripts/lld-link.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/Scripts/lld-link"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/lld-link.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/lld-link.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/lld-link"
+      - "C:/Users/Christopher.Beck.SML-GROUP/scoop/shims/lld-link.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/scoop/shims/lld-link.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/scoop/shims/lld-link"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Roaming/npm/lld-link.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Roaming/npm/lld-link.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Roaming/npm/lld-link"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Ollama/lld-link.com"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Ollama/lld-link.exe"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Ollama/lld-link"
+      - "C:/Program Files/bin/lld-link.com"
+      - "C:/Program Files/bin/lld-link.exe"
+      - "C:/Program Files/bin/lld-link"
+      - "C:/Program Files/sbin/lld-link.com"
+      - "C:/Program Files/sbin/lld-link.exe"
+      - "C:/Program Files/sbin/lld-link"
+      - "C:/Program Files/lld-link.com"
+      - "C:/Program Files/lld-link.exe"
+      - "C:/Program Files/lld-link"
+      - "C:/Program Files (x86)/bin/lld-link.com"
+      - "C:/Program Files (x86)/bin/lld-link.exe"
+      - "C:/Program Files (x86)/bin/lld-link"
+      - "C:/Program Files (x86)/sbin/lld-link.com"
+      - "C:/Program Files (x86)/sbin/lld-link.exe"
+      - "C:/Program Files (x86)/sbin/lld-link"
+      - "C:/Program Files (x86)/lld-link.com"
+      - "C:/Program Files (x86)/lld-link.exe"
+      - "C:/Program Files (x86)/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Program Files/CMake/sbin/lld-link.com"
+      - "C:/Program Files/CMake/sbin/lld-link.exe"
+      - "C:/Program Files/CMake/sbin/lld-link"
+      - "C:/Program Files/CMake/lld-link.com"
+      - "C:/Program Files/CMake/lld-link.exe"
+      - "C:/Program Files/CMake/lld-link"
+      - "C:/Program Files (x86)/VoxelEngine/bin/lld-link.com"
+      - "C:/Program Files (x86)/VoxelEngine/bin/lld-link.exe"
+      - "C:/Program Files (x86)/VoxelEngine/bin/lld-link"
+      - "C:/Program Files (x86)/VoxelEngine/sbin/lld-link.com"
+      - "C:/Program Files (x86)/VoxelEngine/sbin/lld-link.exe"
+      - "C:/Program Files (x86)/VoxelEngine/sbin/lld-link"
+      - "C:/Program Files (x86)/VoxelEngine/lld-link.com"
+      - "C:/Program Files (x86)/VoxelEngine/lld-link.exe"
+      - "C:/Program Files (x86)/VoxelEngine/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "B:\\Python\\Scripts\\"
+        - "B:\\Python\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\120\\Tools\\Binn\\"
+        - "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0"
+        - "C:\\Users\\christopher.beck\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\Scripts"
+        - "C:\\Program Files\\PuTTY\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\doxygen\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\scoop\\shims"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Ollama"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/VoxelEngine"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/VoxelEngine"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "build/_deps/glfw-src/CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-a7h2i0"
+      binary: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-a7h2i0"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-a7h2i0'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_23435.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.14+a129329f1 for .NET Framework
+        Build started 18/08/2025 10:18:00.
+        
+        Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-a7h2i0\\cmTC_23435.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_23435.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-a7h2i0\\Debug\\".
+          Creating directory "cmTC_23435.dir\\Debug\\cmTC_23435.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_23435.dir\\Debug\\cmTC_23435.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_23435.dir\\Debug\\cmTC_23435.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_23435.dir\\Debug\\\\" /Fd"cmTC_23435.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.1\\Modules\\CMakeCCompilerABI.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35211 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_23435.dir\\Debug\\\\" /Fd"cmTC_23435.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.1\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-a7h2i0\\Debug\\cmTC_23435.exe" /INCREMENTAL /ILK:"cmTC_23435.dir\\Debug\\cmTC_23435.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-a7h2i0/Debug/cmTC_23435.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-a7h2i0/Debug/cmTC_23435.lib" /MACHINE:X64  /machine:x64 cmTC_23435.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_23435.vcxproj -> B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-a7h2i0\\Debug\\cmTC_23435.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_23435.dir\\Debug\\cmTC_23435.tlog\\unsuccessfulbuild".
+          Touching "cmTC_23435.dir\\Debug\\cmTC_23435.tlog\\cmTC_23435.lastbuildstate".
+        Done Building Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-a7h2i0\\cmTC_23435.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:00.81
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "build/_deps/glfw-src/CMakeLists.txt:3 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'C': C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/Internal/CMakeDetermineLinkerId.cmake:36 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "build/_deps/glfw-src/CMakeLists.txt:3 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.44.35211.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindThreads.cmake:97 (check_c_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "build/_deps/glfw-src/CMakeLists.txt:60 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-0y2l5c"
+      binary: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-0y2l5c"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "B:/ScranVox/build/_deps/glfw-src/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: 'B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-0y2l5c'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_4538b.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.14+a129329f1 for .NET Framework
+        Build started 18/08/2025 10:18:02.
+        
+        Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0y2l5c\\cmTC_4538b.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_4538b.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0y2l5c\\Debug\\".
+          Creating directory "cmTC_4538b.dir\\Debug\\cmTC_4538b.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_4538b.dir\\Debug\\cmTC_4538b.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_4538b.dir\\Debug\\cmTC_4538b.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_4538b.dir\\Debug\\\\" /Fd"cmTC_4538b.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0y2l5c\\src.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35211 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_4538b.dir\\Debug\\\\" /Fd"cmTC_4538b.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0y2l5c\\src.c"
+          src.c
+        B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0y2l5c\\src.c(1,10): error C1083: Cannot open include file: 'pthread.h': No such file or directory [B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0y2l5c\\cmTC_4538b.vcxproj]
+        Done Building Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0y2l5c\\cmTC_4538b.vcxproj" (default targets) -- FAILED.
+        
+        Build FAILED.
+        
+        "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0y2l5c\\cmTC_4538b.vcxproj" (default target) (1) ->
+        (ClCompile target) -> 
+          B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0y2l5c\\src.c(1,10): error C1083: Cannot open include file: 'pthread.h': No such file or directory [B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0y2l5c\\cmTC_4538b.vcxproj]
+        
+            0 Warning(s)
+            1 Error(s)
+        
+        Time Elapsed 00:00:00.48
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindThreads.cmake:112 (check_library_exists)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindThreads.cmake:175 (_threads_check_lib)"
+      - "build/_deps/glfw-src/CMakeLists.txt:60 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthreads"
+    directories:
+      source: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-z1p54l"
+      binary: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-z1p54l"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "B:/ScranVox/build/_deps/glfw-src/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREADS_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-z1p54l'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_40541.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.14+a129329f1 for .NET Framework
+        Build started 18/08/2025 10:18:03.
+        
+        Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-z1p54l\\cmTC_40541.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_40541.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-z1p54l\\Debug\\".
+          Creating directory "cmTC_40541.dir\\Debug\\cmTC_40541.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_40541.dir\\Debug\\cmTC_40541.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_40541.dir\\Debug\\cmTC_40541.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_40541.dir\\Debug\\\\" /Fd"cmTC_40541.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-z1p54l\\CheckFunctionExists.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35211 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_40541.dir\\Debug\\\\" /Fd"cmTC_40541.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-z1p54l\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-z1p54l\\Debug\\cmTC_40541.exe" /INCREMENTAL /ILK:"cmTC_40541.dir\\Debug\\cmTC_40541.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-z1p54l/Debug/cmTC_40541.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-z1p54l/Debug/cmTC_40541.lib" /MACHINE:X64  /machine:x64 cmTC_40541.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: cannot open file 'pthreads.lib' [B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-z1p54l\\cmTC_40541.vcxproj]
+        Done Building Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-z1p54l\\cmTC_40541.vcxproj" (default targets) -- FAILED.
+        
+        Build FAILED.
+        
+        "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-z1p54l\\cmTC_40541.vcxproj" (default target) (1) ->
+        (Link target) -> 
+          LINK : fatal error LNK1104: cannot open file 'pthreads.lib' [B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-z1p54l\\cmTC_40541.vcxproj]
+        
+            0 Warning(s)
+            1 Error(s)
+        
+        Time Elapsed 00:00:00.61
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindThreads.cmake:112 (check_library_exists)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindThreads.cmake:176 (_threads_check_lib)"
+      - "build/_deps/glfw-src/CMakeLists.txt:60 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthread"
+    directories:
+      source: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-lwe2un"
+      binary: "B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-lwe2un"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "B:/ScranVox/build/_deps/glfw-src/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREAD_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-lwe2un'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_98bad.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.14+a129329f1 for .NET Framework
+        Build started 18/08/2025 10:18:04.
+        
+        Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lwe2un\\cmTC_98bad.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_98bad.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lwe2un\\Debug\\".
+          Creating directory "cmTC_98bad.dir\\Debug\\cmTC_98bad.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_98bad.dir\\Debug\\cmTC_98bad.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_98bad.dir\\Debug\\cmTC_98bad.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_98bad.dir\\Debug\\\\" /Fd"cmTC_98bad.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lwe2un\\CheckFunctionExists.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35211 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_98bad.dir\\Debug\\\\" /Fd"cmTC_98bad.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lwe2un\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lwe2un\\Debug\\cmTC_98bad.exe" /INCREMENTAL /ILK:"cmTC_98bad.dir\\Debug\\cmTC_98bad.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-lwe2un/Debug/cmTC_98bad.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"B:/ScranVox/build/CMakeFiles/CMakeScratch/TryCompile-lwe2un/Debug/cmTC_98bad.lib" /MACHINE:X64  /machine:x64 cmTC_98bad.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: cannot open file 'pthread.lib' [B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lwe2un\\cmTC_98bad.vcxproj]
+        Done Building Project "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lwe2un\\cmTC_98bad.vcxproj" (default targets) -- FAILED.
+        
+        Build FAILED.
+        
+        "B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lwe2un\\cmTC_98bad.vcxproj" (default target) (1) ->
+        (Link target) -> 
+          LINK : fatal error LNK1104: cannot open file 'pthread.lib' [B:\\ScranVox\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lwe2un\\cmTC_98bad.vcxproj]
+        
+            0 Warning(s)
+            1 Error(s)
+        
+        Time Elapsed 00:00:00.61
+        
+      exitCode: 1
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindDoxygen.cmake:753 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindDoxygen.cmake:937 (_Doxygen_find_doxygen)"
+      - "build/_deps/glfw-src/docs/CMakeLists.txt:35 (find_package)"
+    mode: "program"
+    variable: "DOXYGEN_EXECUTABLE"
+    description: "Doxygen documentation generation tool (https://www.doxygen.nl)"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "doxygen"
+    candidate_directories:
+      - "B:/Python/Scripts/"
+      - "B:/Python/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/"
+      - "C:/Program Files/PuTTY/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/doxygen/bin/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/scoop/shims/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Roaming/npm/"
+      - "C:/Users/Christopher.Beck.SML-GROUP/AppData/Local/Programs/Ollama/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/VoxelEngine/bin/"
+      - "C:/Program Files (x86)/VoxelEngine/sbin/"
+      - "C:/Program Files (x86)/VoxelEngine/"
+      - "/REGISTRY-NOTFOUND/bin/"
+      - "/Applications/Doxygen.app/Contents/Resources/"
+      - "/Applications/Doxygen.app/Contents/MacOS/"
+      - "/Applications/Utilities/Doxygen.app/Contents/Resources/"
+      - "/Applications/Utilities/Doxygen.app/Contents/MacOS/"
+    searched_directories:
+      - "B:/Python/Scripts/doxygen.com"
+      - "B:/Python/Scripts/doxygen.exe"
+      - "B:/Python/Scripts/doxygen"
+      - "B:/Python/doxygen.com"
+      - "B:/Python/doxygen.exe"
+      - "B:/Python/doxygen"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/doxygen.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/doxygen.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/doxygen"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/doxygen.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/doxygen.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/doxygen"
+      - "C:/Windows/System32/doxygen.com"
+      - "C:/Windows/System32/doxygen.exe"
+      - "C:/Windows/System32/doxygen"
+      - "C:/Windows/doxygen.com"
+      - "C:/Windows/doxygen.exe"
+      - "C:/Windows/doxygen"
+      - "C:/Windows/System32/wbem/doxygen.com"
+      - "C:/Windows/System32/wbem/doxygen.exe"
+      - "C:/Windows/System32/wbem/doxygen"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/doxygen.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/doxygen.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/doxygen"
+      - "C:/Windows/System32/OpenSSH/doxygen.com"
+      - "C:/Windows/System32/OpenSSH/doxygen.exe"
+      - "C:/Windows/System32/OpenSSH/doxygen"
+      - "C:/Program Files/dotnet/doxygen.com"
+      - "C:/Program Files/dotnet/doxygen.exe"
+      - "C:/Program Files/dotnet/doxygen"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/doxygen.com"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/doxygen.exe"
+      - "C:/Program Files/Microsoft SQL Server/120/Tools/Binn/doxygen"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/doxygen.com"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/doxygen.exe"
+      - "C:/Program Files/WindowsApps/PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0/doxygen"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/doxygen.com"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/doxygen.exe"
+      - "C:/Users/christopher.beck/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0/LocalCache/local-packages/Python310/Scripts/doxygen"
+      - "C:/Program Files/PuTTY/doxygen.com"
+      - "C:/Program Files/PuTTY/doxygen.exe"
+      - "C:/Program Files/PuTTY/doxygen"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/doxygen.com"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/doxygen.exe"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/doxygen"
+      - "C:/Program Files/Git/cmd/doxygen.com"
+      - "C:/Program Files/Git/cmd/doxygen.exe"
+      - "C:/Program Files/Git/cmd/doxygen"
+      - "C:/Program Files/nodejs/doxygen.com"
+      - "C:/Program Files/nodejs/doxygen.exe"
+      - "C:/Program Files/nodejs/doxygen"
+      - "C:/ProgramData/chocolatey/bin/doxygen.com"
+      - "C:/ProgramData/chocolatey/bin/doxygen.exe"
+      - "C:/ProgramData/chocolatey/bin/doxygen"
+      - "C:/Program Files/doxygen/bin/doxygen.com"
+    found: "C:/Program Files/doxygen/bin/doxygen.exe"
+    search_context:
+      ENV{PATH}:
+        - "B:\\Python\\Scripts\\"
+        - "B:\\Python\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\120\\Tools\\Binn\\"
+        - "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0"
+        - "C:\\Users\\christopher.beck\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\Scripts"
+        - "C:\\Program Files\\PuTTY\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\doxygen\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\scoop\\shims"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Ollama"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/VoxelEngine"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/VoxelEngine"
+...
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindPython/Support.cmake:2173 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindPython.cmake:706 (include)"
+      - "build/_deps/glad-src/CMakeLists.txt:32 (find_package)"
+    mode: "program"
+    variable: "_Python_EXECUTABLE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: false
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "python3.14"
+      - "python3"
+      - "python"
+      - "ipy3.14"
+      - "ipy3"
+      - "ipy64"
+      - "ipy32"
+      - "ipy"
+      - "ipy.exe"
+    candidate_directories:
+      - "/REGISTRY-NOTFOUND/bin/"
+      - "/REGISTRY-NOTFOUND/Scripts/"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/"
+      - "/REGISTRY-NOTFOUND/net45/"
+      - "/REGISTRY-NOTFOUND/net40/"
+      - "/REGISTRY-NOTFOUND/"
+    searched_directories:
+      - "/REGISTRY-NOTFOUND/bin/python3.14.com"
+      - "/REGISTRY-NOTFOUND/bin/python3.14.exe"
+      - "/REGISTRY-NOTFOUND/bin/python3.14"
+      - "/REGISTRY-NOTFOUND/bin/python3.com"
+      - "/REGISTRY-NOTFOUND/bin/python3.exe"
+      - "/REGISTRY-NOTFOUND/bin/python3"
+      - "/REGISTRY-NOTFOUND/bin/python.com"
+      - "/REGISTRY-NOTFOUND/bin/python.exe"
+      - "/REGISTRY-NOTFOUND/bin/python"
+      - "/REGISTRY-NOTFOUND/bin/ipy3.14.com"
+      - "/REGISTRY-NOTFOUND/bin/ipy3.14.exe"
+      - "/REGISTRY-NOTFOUND/bin/ipy3.14"
+      - "/REGISTRY-NOTFOUND/bin/ipy3.com"
+      - "/REGISTRY-NOTFOUND/bin/ipy3.exe"
+      - "/REGISTRY-NOTFOUND/bin/ipy3"
+      - "/REGISTRY-NOTFOUND/bin/ipy64.com"
+      - "/REGISTRY-NOTFOUND/bin/ipy64.exe"
+      - "/REGISTRY-NOTFOUND/bin/ipy64"
+      - "/REGISTRY-NOTFOUND/bin/ipy32.com"
+      - "/REGISTRY-NOTFOUND/bin/ipy32.exe"
+      - "/REGISTRY-NOTFOUND/bin/ipy32"
+      - "/REGISTRY-NOTFOUND/bin/ipy.com"
+      - "/REGISTRY-NOTFOUND/bin/ipy.exe"
+      - "/REGISTRY-NOTFOUND/bin/ipy"
+      - "/REGISTRY-NOTFOUND/bin/ipy.exe.com"
+      - "/REGISTRY-NOTFOUND/bin/ipy.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/python3.14.com"
+      - "/REGISTRY-NOTFOUND/Scripts/python3.14.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/python3.14"
+      - "/REGISTRY-NOTFOUND/Scripts/python3.com"
+      - "/REGISTRY-NOTFOUND/Scripts/python3.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/python3"
+      - "/REGISTRY-NOTFOUND/Scripts/python.com"
+      - "/REGISTRY-NOTFOUND/Scripts/python.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/python"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy3.14.com"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy3.14.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy3.14"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy3.com"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy3.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy3"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy64.com"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy64.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy64"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy32.com"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy32.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy32"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy.com"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy.exe.com"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/python3.14.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/python3.14.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/python3.14"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/python3.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/python3.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/python3"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/python.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/python.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/python"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy3.14.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy3.14.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy3.14"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy3.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy3.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy3"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy64.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy64.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy64"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy32.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy32.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy32"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy.exe.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy.exe"
+      - "/REGISTRY-NOTFOUND/net45/python3.14.com"
+      - "/REGISTRY-NOTFOUND/net45/python3.14.exe"
+      - "/REGISTRY-NOTFOUND/net45/python3.14"
+      - "/REGISTRY-NOTFOUND/net45/python3.com"
+      - "/REGISTRY-NOTFOUND/net45/python3.exe"
+      - "/REGISTRY-NOTFOUND/net45/python3"
+      - "/REGISTRY-NOTFOUND/net45/python.com"
+      - "/REGISTRY-NOTFOUND/net45/python.exe"
+      - "/REGISTRY-NOTFOUND/net45/python"
+      - "/REGISTRY-NOTFOUND/net45/ipy3.14.com"
+      - "/REGISTRY-NOTFOUND/net45/ipy3.14.exe"
+      - "/REGISTRY-NOTFOUND/net45/ipy3.14"
+      - "/REGISTRY-NOTFOUND/net45/ipy3.com"
+      - "/REGISTRY-NOTFOUND/net45/ipy3.exe"
+      - "/REGISTRY-NOTFOUND/net45/ipy3"
+      - "/REGISTRY-NOTFOUND/net45/ipy64.com"
+      - "/REGISTRY-NOTFOUND/net45/ipy64.exe"
+      - "/REGISTRY-NOTFOUND/net45/ipy64"
+      - "/REGISTRY-NOTFOUND/net45/ipy32.com"
+      - "/REGISTRY-NOTFOUND/net45/ipy32.exe"
+      - "/REGISTRY-NOTFOUND/net45/ipy32"
+      - "/REGISTRY-NOTFOUND/net45/ipy.com"
+      - "/REGISTRY-NOTFOUND/net45/ipy.exe"
+      - "/REGISTRY-NOTFOUND/net45/ipy"
+      - "/REGISTRY-NOTFOUND/net45/ipy.exe.com"
+      - "/REGISTRY-NOTFOUND/net45/ipy.exe"
+      - "/REGISTRY-NOTFOUND/net40/python3.14.com"
+      - "/REGISTRY-NOTFOUND/net40/python3.14.exe"
+      - "/REGISTRY-NOTFOUND/net40/python3.14"
+      - "/REGISTRY-NOTFOUND/net40/python3.com"
+      - "/REGISTRY-NOTFOUND/net40/python3.exe"
+      - "/REGISTRY-NOTFOUND/net40/python3"
+      - "/REGISTRY-NOTFOUND/net40/python.com"
+      - "/REGISTRY-NOTFOUND/net40/python.exe"
+      - "/REGISTRY-NOTFOUND/net40/python"
+      - "/REGISTRY-NOTFOUND/net40/ipy3.14.com"
+      - "/REGISTRY-NOTFOUND/net40/ipy3.14.exe"
+      - "/REGISTRY-NOTFOUND/net40/ipy3.14"
+      - "/REGISTRY-NOTFOUND/net40/ipy3.com"
+      - "/REGISTRY-NOTFOUND/net40/ipy3.exe"
+      - "/REGISTRY-NOTFOUND/net40/ipy3"
+      - "/REGISTRY-NOTFOUND/net40/ipy64.com"
+      - "/REGISTRY-NOTFOUND/net40/ipy64.exe"
+      - "/REGISTRY-NOTFOUND/net40/ipy64"
+      - "/REGISTRY-NOTFOUND/net40/ipy32.com"
+      - "/REGISTRY-NOTFOUND/net40/ipy32.exe"
+      - "/REGISTRY-NOTFOUND/net40/ipy32"
+      - "/REGISTRY-NOTFOUND/net40/ipy.com"
+      - "/REGISTRY-NOTFOUND/net40/ipy.exe"
+      - "/REGISTRY-NOTFOUND/net40/ipy"
+      - "/REGISTRY-NOTFOUND/net40/ipy.exe.com"
+      - "/REGISTRY-NOTFOUND/net40/ipy.exe"
+      - "/REGISTRY-NOTFOUND/python3.14.com"
+      - "/REGISTRY-NOTFOUND/python3.14.exe"
+      - "/REGISTRY-NOTFOUND/python3.14"
+      - "/REGISTRY-NOTFOUND/python3.com"
+      - "/REGISTRY-NOTFOUND/python3.exe"
+      - "/REGISTRY-NOTFOUND/python3"
+      - "/REGISTRY-NOTFOUND/python.com"
+      - "/REGISTRY-NOTFOUND/python.exe"
+      - "/REGISTRY-NOTFOUND/python"
+      - "/REGISTRY-NOTFOUND/ipy3.14.com"
+      - "/REGISTRY-NOTFOUND/ipy3.14.exe"
+      - "/REGISTRY-NOTFOUND/ipy3.14"
+      - "/REGISTRY-NOTFOUND/ipy3.com"
+      - "/REGISTRY-NOTFOUND/ipy3.exe"
+      - "/REGISTRY-NOTFOUND/ipy3"
+      - "/REGISTRY-NOTFOUND/ipy64.com"
+      - "/REGISTRY-NOTFOUND/ipy64.exe"
+      - "/REGISTRY-NOTFOUND/ipy64"
+      - "/REGISTRY-NOTFOUND/ipy32.com"
+      - "/REGISTRY-NOTFOUND/ipy32.exe"
+      - "/REGISTRY-NOTFOUND/ipy32"
+      - "/REGISTRY-NOTFOUND/ipy.com"
+      - "/REGISTRY-NOTFOUND/ipy.exe"
+      - "/REGISTRY-NOTFOUND/ipy"
+      - "/REGISTRY-NOTFOUND/ipy.exe.com"
+      - "/REGISTRY-NOTFOUND/ipy.exe"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "B:\\Python\\Scripts\\"
+        - "B:\\Python\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\120\\Tools\\Binn\\"
+        - "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0"
+        - "C:\\Users\\christopher.beck\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\Scripts"
+        - "C:\\Program Files\\PuTTY\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\doxygen\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\scoop\\shims"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Ollama"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/VoxelEngine"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/VoxelEngine"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindPython/Support.cmake:2173 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindPython.cmake:706 (include)"
+      - "build/_deps/glad-src/CMakeLists.txt:32 (find_package)"
+    mode: "program"
+    variable: "_Python_EXECUTABLE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: false
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "python3.10"
+      - "python3"
+      - "python"
+      - "ipy3.10"
+      - "ipy3"
+      - "ipy64"
+      - "ipy32"
+      - "ipy"
+      - "ipy.exe"
+    candidate_directories:
+      - "/REGISTRY-NOTFOUND/bin/"
+      - "/REGISTRY-NOTFOUND/Scripts/"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.10/"
+      - "/REGISTRY-NOTFOUND/net45/"
+      - "/REGISTRY-NOTFOUND/net40/"
+      - "/REGISTRY-NOTFOUND/"
+      - "B:/Python/bin/"
+      - "B:/Python/Scripts/"
+      - "B:/Python/share/ironpython3.10/"
+      - "B:/Python/net45/"
+      - "B:/Python/net40/"
+      - "B:/Python/"
+    searched_directories:
+      - "/REGISTRY-NOTFOUND/bin/python3.10.com"
+      - "/REGISTRY-NOTFOUND/bin/python3.10.exe"
+      - "/REGISTRY-NOTFOUND/bin/python3.10"
+      - "/REGISTRY-NOTFOUND/bin/python3.com"
+      - "/REGISTRY-NOTFOUND/bin/python3.exe"
+      - "/REGISTRY-NOTFOUND/bin/python3"
+      - "/REGISTRY-NOTFOUND/bin/python.com"
+      - "/REGISTRY-NOTFOUND/bin/python.exe"
+      - "/REGISTRY-NOTFOUND/bin/python"
+      - "/REGISTRY-NOTFOUND/bin/ipy3.10.com"
+      - "/REGISTRY-NOTFOUND/bin/ipy3.10.exe"
+      - "/REGISTRY-NOTFOUND/bin/ipy3.10"
+      - "/REGISTRY-NOTFOUND/bin/ipy3.com"
+      - "/REGISTRY-NOTFOUND/bin/ipy3.exe"
+      - "/REGISTRY-NOTFOUND/bin/ipy3"
+      - "/REGISTRY-NOTFOUND/bin/ipy64.com"
+      - "/REGISTRY-NOTFOUND/bin/ipy64.exe"
+      - "/REGISTRY-NOTFOUND/bin/ipy64"
+      - "/REGISTRY-NOTFOUND/bin/ipy32.com"
+      - "/REGISTRY-NOTFOUND/bin/ipy32.exe"
+      - "/REGISTRY-NOTFOUND/bin/ipy32"
+      - "/REGISTRY-NOTFOUND/bin/ipy.com"
+      - "/REGISTRY-NOTFOUND/bin/ipy.exe"
+      - "/REGISTRY-NOTFOUND/bin/ipy"
+      - "/REGISTRY-NOTFOUND/bin/ipy.exe.com"
+      - "/REGISTRY-NOTFOUND/bin/ipy.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/python3.10.com"
+      - "/REGISTRY-NOTFOUND/Scripts/python3.10.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/python3.10"
+      - "/REGISTRY-NOTFOUND/Scripts/python3.com"
+      - "/REGISTRY-NOTFOUND/Scripts/python3.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/python3"
+      - "/REGISTRY-NOTFOUND/Scripts/python.com"
+      - "/REGISTRY-NOTFOUND/Scripts/python.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/python"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy3.10.com"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy3.10.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy3.10"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy3.com"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy3.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy3"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy64.com"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy64.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy64"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy32.com"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy32.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy32"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy.com"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy.exe.com"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.10/python3.10.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.10/python3.10.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.10/python3.10"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.10/python3.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.10/python3.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.10/python3"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.10/python.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.10/python.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.10/python"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.10/ipy3.10.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.10/ipy3.10.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.10/ipy3.10"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.10/ipy3.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.10/ipy3.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.10/ipy3"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.10/ipy64.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.10/ipy64.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.10/ipy64"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.10/ipy32.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.10/ipy32.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.10/ipy32"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.10/ipy.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.10/ipy.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.10/ipy"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.10/ipy.exe.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.10/ipy.exe"
+      - "/REGISTRY-NOTFOUND/net45/python3.10.com"
+      - "/REGISTRY-NOTFOUND/net45/python3.10.exe"
+      - "/REGISTRY-NOTFOUND/net45/python3.10"
+      - "/REGISTRY-NOTFOUND/net45/python3.com"
+      - "/REGISTRY-NOTFOUND/net45/python3.exe"
+      - "/REGISTRY-NOTFOUND/net45/python3"
+      - "/REGISTRY-NOTFOUND/net45/python.com"
+      - "/REGISTRY-NOTFOUND/net45/python.exe"
+      - "/REGISTRY-NOTFOUND/net45/python"
+      - "/REGISTRY-NOTFOUND/net45/ipy3.10.com"
+      - "/REGISTRY-NOTFOUND/net45/ipy3.10.exe"
+      - "/REGISTRY-NOTFOUND/net45/ipy3.10"
+      - "/REGISTRY-NOTFOUND/net45/ipy3.com"
+      - "/REGISTRY-NOTFOUND/net45/ipy3.exe"
+      - "/REGISTRY-NOTFOUND/net45/ipy3"
+      - "/REGISTRY-NOTFOUND/net45/ipy64.com"
+      - "/REGISTRY-NOTFOUND/net45/ipy64.exe"
+      - "/REGISTRY-NOTFOUND/net45/ipy64"
+      - "/REGISTRY-NOTFOUND/net45/ipy32.com"
+      - "/REGISTRY-NOTFOUND/net45/ipy32.exe"
+      - "/REGISTRY-NOTFOUND/net45/ipy32"
+      - "/REGISTRY-NOTFOUND/net45/ipy.com"
+      - "/REGISTRY-NOTFOUND/net45/ipy.exe"
+      - "/REGISTRY-NOTFOUND/net45/ipy"
+      - "/REGISTRY-NOTFOUND/net45/ipy.exe.com"
+      - "/REGISTRY-NOTFOUND/net45/ipy.exe"
+      - "/REGISTRY-NOTFOUND/net40/python3.10.com"
+      - "/REGISTRY-NOTFOUND/net40/python3.10.exe"
+      - "/REGISTRY-NOTFOUND/net40/python3.10"
+      - "/REGISTRY-NOTFOUND/net40/python3.com"
+      - "/REGISTRY-NOTFOUND/net40/python3.exe"
+      - "/REGISTRY-NOTFOUND/net40/python3"
+      - "/REGISTRY-NOTFOUND/net40/python.com"
+      - "/REGISTRY-NOTFOUND/net40/python.exe"
+      - "/REGISTRY-NOTFOUND/net40/python"
+      - "/REGISTRY-NOTFOUND/net40/ipy3.10.com"
+      - "/REGISTRY-NOTFOUND/net40/ipy3.10.exe"
+      - "/REGISTRY-NOTFOUND/net40/ipy3.10"
+      - "/REGISTRY-NOTFOUND/net40/ipy3.com"
+      - "/REGISTRY-NOTFOUND/net40/ipy3.exe"
+      - "/REGISTRY-NOTFOUND/net40/ipy3"
+      - "/REGISTRY-NOTFOUND/net40/ipy64.com"
+      - "/REGISTRY-NOTFOUND/net40/ipy64.exe"
+      - "/REGISTRY-NOTFOUND/net40/ipy64"
+      - "/REGISTRY-NOTFOUND/net40/ipy32.com"
+      - "/REGISTRY-NOTFOUND/net40/ipy32.exe"
+      - "/REGISTRY-NOTFOUND/net40/ipy32"
+      - "/REGISTRY-NOTFOUND/net40/ipy.com"
+      - "/REGISTRY-NOTFOUND/net40/ipy.exe"
+      - "/REGISTRY-NOTFOUND/net40/ipy"
+      - "/REGISTRY-NOTFOUND/net40/ipy.exe.com"
+      - "/REGISTRY-NOTFOUND/net40/ipy.exe"
+      - "/REGISTRY-NOTFOUND/python3.10.com"
+      - "/REGISTRY-NOTFOUND/python3.10.exe"
+      - "/REGISTRY-NOTFOUND/python3.10"
+      - "/REGISTRY-NOTFOUND/python3.com"
+      - "/REGISTRY-NOTFOUND/python3.exe"
+      - "/REGISTRY-NOTFOUND/python3"
+      - "/REGISTRY-NOTFOUND/python.com"
+      - "/REGISTRY-NOTFOUND/python.exe"
+      - "/REGISTRY-NOTFOUND/python"
+      - "/REGISTRY-NOTFOUND/ipy3.10.com"
+      - "/REGISTRY-NOTFOUND/ipy3.10.exe"
+      - "/REGISTRY-NOTFOUND/ipy3.10"
+      - "/REGISTRY-NOTFOUND/ipy3.com"
+      - "/REGISTRY-NOTFOUND/ipy3.exe"
+      - "/REGISTRY-NOTFOUND/ipy3"
+      - "/REGISTRY-NOTFOUND/ipy64.com"
+      - "/REGISTRY-NOTFOUND/ipy64.exe"
+      - "/REGISTRY-NOTFOUND/ipy64"
+      - "/REGISTRY-NOTFOUND/ipy32.com"
+      - "/REGISTRY-NOTFOUND/ipy32.exe"
+      - "/REGISTRY-NOTFOUND/ipy32"
+      - "/REGISTRY-NOTFOUND/ipy.com"
+      - "/REGISTRY-NOTFOUND/ipy.exe"
+      - "/REGISTRY-NOTFOUND/ipy"
+      - "/REGISTRY-NOTFOUND/ipy.exe.com"
+      - "/REGISTRY-NOTFOUND/ipy.exe"
+      - "B:/Python/bin/python3.10.com"
+      - "B:/Python/bin/python3.10.exe"
+      - "B:/Python/bin/python3.10"
+      - "B:/Python/bin/python3.com"
+      - "B:/Python/bin/python3.exe"
+      - "B:/Python/bin/python3"
+      - "B:/Python/bin/python.com"
+      - "B:/Python/bin/python.exe"
+      - "B:/Python/bin/python"
+      - "B:/Python/bin/ipy3.10.com"
+      - "B:/Python/bin/ipy3.10.exe"
+      - "B:/Python/bin/ipy3.10"
+      - "B:/Python/bin/ipy3.com"
+      - "B:/Python/bin/ipy3.exe"
+      - "B:/Python/bin/ipy3"
+      - "B:/Python/bin/ipy64.com"
+      - "B:/Python/bin/ipy64.exe"
+      - "B:/Python/bin/ipy64"
+      - "B:/Python/bin/ipy32.com"
+      - "B:/Python/bin/ipy32.exe"
+      - "B:/Python/bin/ipy32"
+      - "B:/Python/bin/ipy.com"
+      - "B:/Python/bin/ipy.exe"
+      - "B:/Python/bin/ipy"
+      - "B:/Python/bin/ipy.exe.com"
+      - "B:/Python/bin/ipy.exe"
+      - "B:/Python/Scripts/python3.10.com"
+      - "B:/Python/Scripts/python3.10.exe"
+      - "B:/Python/Scripts/python3.10"
+      - "B:/Python/Scripts/python3.com"
+      - "B:/Python/Scripts/python3.exe"
+      - "B:/Python/Scripts/python3"
+      - "B:/Python/Scripts/python.com"
+      - "B:/Python/Scripts/python.exe"
+      - "B:/Python/Scripts/python"
+      - "B:/Python/Scripts/ipy3.10.com"
+      - "B:/Python/Scripts/ipy3.10.exe"
+      - "B:/Python/Scripts/ipy3.10"
+      - "B:/Python/Scripts/ipy3.com"
+      - "B:/Python/Scripts/ipy3.exe"
+      - "B:/Python/Scripts/ipy3"
+      - "B:/Python/Scripts/ipy64.com"
+      - "B:/Python/Scripts/ipy64.exe"
+      - "B:/Python/Scripts/ipy64"
+      - "B:/Python/Scripts/ipy32.com"
+      - "B:/Python/Scripts/ipy32.exe"
+      - "B:/Python/Scripts/ipy32"
+      - "B:/Python/Scripts/ipy.com"
+      - "B:/Python/Scripts/ipy.exe"
+      - "B:/Python/Scripts/ipy"
+      - "B:/Python/Scripts/ipy.exe.com"
+      - "B:/Python/Scripts/ipy.exe"
+      - "B:/Python/share/ironpython3.10/python3.10.com"
+      - "B:/Python/share/ironpython3.10/python3.10.exe"
+      - "B:/Python/share/ironpython3.10/python3.10"
+      - "B:/Python/share/ironpython3.10/python3.com"
+      - "B:/Python/share/ironpython3.10/python3.exe"
+      - "B:/Python/share/ironpython3.10/python3"
+      - "B:/Python/share/ironpython3.10/python.com"
+      - "B:/Python/share/ironpython3.10/python.exe"
+      - "B:/Python/share/ironpython3.10/python"
+      - "B:/Python/share/ironpython3.10/ipy3.10.com"
+      - "B:/Python/share/ironpython3.10/ipy3.10.exe"
+      - "B:/Python/share/ironpython3.10/ipy3.10"
+      - "B:/Python/share/ironpython3.10/ipy3.com"
+      - "B:/Python/share/ironpython3.10/ipy3.exe"
+      - "B:/Python/share/ironpython3.10/ipy3"
+      - "B:/Python/share/ironpython3.10/ipy64.com"
+      - "B:/Python/share/ironpython3.10/ipy64.exe"
+      - "B:/Python/share/ironpython3.10/ipy64"
+      - "B:/Python/share/ironpython3.10/ipy32.com"
+      - "B:/Python/share/ironpython3.10/ipy32.exe"
+      - "B:/Python/share/ironpython3.10/ipy32"
+      - "B:/Python/share/ironpython3.10/ipy.com"
+      - "B:/Python/share/ironpython3.10/ipy.exe"
+      - "B:/Python/share/ironpython3.10/ipy"
+      - "B:/Python/share/ironpython3.10/ipy.exe.com"
+      - "B:/Python/share/ironpython3.10/ipy.exe"
+      - "B:/Python/net45/python3.10.com"
+      - "B:/Python/net45/python3.10.exe"
+      - "B:/Python/net45/python3.10"
+      - "B:/Python/net45/python3.com"
+      - "B:/Python/net45/python3.exe"
+      - "B:/Python/net45/python3"
+      - "B:/Python/net45/python.com"
+      - "B:/Python/net45/python.exe"
+      - "B:/Python/net45/python"
+      - "B:/Python/net45/ipy3.10.com"
+      - "B:/Python/net45/ipy3.10.exe"
+      - "B:/Python/net45/ipy3.10"
+      - "B:/Python/net45/ipy3.com"
+      - "B:/Python/net45/ipy3.exe"
+      - "B:/Python/net45/ipy3"
+      - "B:/Python/net45/ipy64.com"
+      - "B:/Python/net45/ipy64.exe"
+      - "B:/Python/net45/ipy64"
+      - "B:/Python/net45/ipy32.com"
+      - "B:/Python/net45/ipy32.exe"
+      - "B:/Python/net45/ipy32"
+      - "B:/Python/net45/ipy.com"
+      - "B:/Python/net45/ipy.exe"
+      - "B:/Python/net45/ipy"
+      - "B:/Python/net45/ipy.exe.com"
+      - "B:/Python/net45/ipy.exe"
+      - "B:/Python/net40/python3.10.com"
+      - "B:/Python/net40/python3.10.exe"
+      - "B:/Python/net40/python3.10"
+      - "B:/Python/net40/python3.com"
+      - "B:/Python/net40/python3.exe"
+      - "B:/Python/net40/python3"
+      - "B:/Python/net40/python.com"
+      - "B:/Python/net40/python.exe"
+      - "B:/Python/net40/python"
+      - "B:/Python/net40/ipy3.10.com"
+      - "B:/Python/net40/ipy3.10.exe"
+      - "B:/Python/net40/ipy3.10"
+      - "B:/Python/net40/ipy3.com"
+      - "B:/Python/net40/ipy3.exe"
+      - "B:/Python/net40/ipy3"
+      - "B:/Python/net40/ipy64.com"
+      - "B:/Python/net40/ipy64.exe"
+      - "B:/Python/net40/ipy64"
+      - "B:/Python/net40/ipy32.com"
+      - "B:/Python/net40/ipy32.exe"
+      - "B:/Python/net40/ipy32"
+      - "B:/Python/net40/ipy.com"
+      - "B:/Python/net40/ipy.exe"
+      - "B:/Python/net40/ipy"
+      - "B:/Python/net40/ipy.exe.com"
+      - "B:/Python/net40/ipy.exe"
+      - "B:/Python/python3.10.com"
+      - "B:/Python/python3.10.exe"
+      - "B:/Python/python3.10"
+      - "B:/Python/python3.com"
+      - "B:/Python/python3.exe"
+      - "B:/Python/python3"
+      - "B:/Python/python.com"
+    found: "B:/Python/python.exe"
+    search_context:
+      ENV{PATH}:
+        - "B:\\Python\\Scripts\\"
+        - "B:\\Python\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\120\\Tools\\Binn\\"
+        - "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0"
+        - "C:\\Users\\christopher.beck\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\Scripts"
+        - "C:\\Program Files\\PuTTY\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\doxygen\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\scoop\\shims"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Ollama"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/VoxelEngine"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/VoxelEngine"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindPython/Support.cmake:2430 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindPython.cmake:706 (include)"
+      - "build/_deps/glad-src/CMakeLists.txt:32 (find_package)"
+    mode: "program"
+    variable: "_Python_EXECUTABLE_DEBUG"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "python3.10_d"
+      - "python3_d"
+      - "python_d"
+    candidate_directories:
+      - "B:/Python/"
+    searched_directories:
+      - "B:/Python/python3.10_d.com"
+      - "B:/Python/python3.10_d.exe"
+      - "B:/Python/python3.10_d"
+      - "B:/Python/python3_d.com"
+      - "B:/Python/python3_d.exe"
+      - "B:/Python/python3_d"
+      - "B:/Python/python_d.com"
+    found: "B:/Python/python_d.exe"
+    search_context:
+      ENV{PATH}:
+        - "B:\\Python\\Scripts\\"
+        - "B:\\Python\\"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\120\\Tools\\Binn\\"
+        - "C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0"
+        - "C:\\Users\\christopher.beck\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.10_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python310\\Scripts"
+        - "C:\\Program Files\\PuTTY\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\doxygen\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\scoop\\shims"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Christopher.Beck.SML-GROUP\\AppData\\Local\\Programs\\Ollama"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/VoxelEngine"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/VoxelEngine"
+...

@@ -1,0 +1,150 @@
+^B:\SCRANVOX\BUILD\_DEPS\GLFW-SUBBUILD\CMAKEFILES\C7208EFBB94E884C8CB60D6804B7783F\GLFW-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P B:/ScranVox/build/_deps/glfw-subbuild/glfw-populate-prefix/tmp/glfw-populate-mkdirs.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch B:/ScranVox/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/Debug/glfw-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\GLFW-SUBBUILD\CMAKEFILES\C7208EFBB94E884C8CB60D6804B7783F\GLFW-POPULATE-DOWNLOAD.RULE
+setlocal
+cd B:\ScranVox\build\_deps
+if %errorlevel% neq 0 goto :cmEnd
+B:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P B:/ScranVox/build/_deps/glfw-subbuild/glfw-populate-prefix/tmp/glfw-populate-gitclone.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch B:/ScranVox/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/Debug/glfw-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\GLFW-SUBBUILD\CMAKEFILES\C7208EFBB94E884C8CB60D6804B7783F\GLFW-POPULATE-UPDATE.RULE
+setlocal
+cd B:\ScranVox\build\_deps\glfw-src
+if %errorlevel% neq 0 goto :cmEnd
+B:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P B:/ScranVox/build/_deps/glfw-subbuild/glfw-populate-prefix/tmp/glfw-populate-gitupdate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\GLFW-SUBBUILD\CMAKEFILES\C7208EFBB94E884C8CB60D6804B7783F\GLFW-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch B:/ScranVox/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/Debug/glfw-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\GLFW-SUBBUILD\CMAKEFILES\C7208EFBB94E884C8CB60D6804B7783F\GLFW-POPULATE-CONFIGURE.RULE
+setlocal
+cd B:\ScranVox\build\_deps\glfw-build
+if %errorlevel% neq 0 goto :cmEnd
+B:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch B:/ScranVox/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/Debug/glfw-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\GLFW-SUBBUILD\CMAKEFILES\C7208EFBB94E884C8CB60D6804B7783F\GLFW-POPULATE-BUILD.RULE
+setlocal
+cd B:\ScranVox\build\_deps\glfw-build
+if %errorlevel% neq 0 goto :cmEnd
+B:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch B:/ScranVox/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/Debug/glfw-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\GLFW-SUBBUILD\CMAKEFILES\C7208EFBB94E884C8CB60D6804B7783F\GLFW-POPULATE-INSTALL.RULE
+setlocal
+cd B:\ScranVox\build\_deps\glfw-build
+if %errorlevel% neq 0 goto :cmEnd
+B:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch B:/ScranVox/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/Debug/glfw-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\GLFW-SUBBUILD\CMAKEFILES\C7208EFBB94E884C8CB60D6804B7783F\GLFW-POPULATE-TEST.RULE
+setlocal
+cd B:\ScranVox\build\_deps\glfw-build
+if %errorlevel% neq 0 goto :cmEnd
+B:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch B:/ScranVox/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/Debug/glfw-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\GLFW-SUBBUILD\CMAKEFILES\129DE78BE6BFA6452598336EE2C100D3\GLFW-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory B:/ScranVox/build/_deps/glfw-subbuild/CMakeFiles/Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch B:/ScranVox/build/_deps/glfw-subbuild/CMakeFiles/Debug/glfw-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch B:/ScranVox/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/Debug/glfw-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\GLFW-SUBBUILD\CMAKEFILES\15ACB3096E8D8756A4E4577C01871915\GLFW-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\GLFW-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SB:/ScranVox/build/_deps/glfw-subbuild -BB:/ScranVox/build/_deps/glfw-subbuild --check-stamp-file B:/ScranVox/build/_deps/glfw-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

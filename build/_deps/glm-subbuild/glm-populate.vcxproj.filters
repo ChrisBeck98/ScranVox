@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="B:\ScranVox\build\_deps\glm-subbuild\CMakeFiles\ec9e7e23d5300e92b9121c5b0e8e663b\glm-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="B:\ScranVox\build\_deps\glm-subbuild\CMakeFiles\ec9e7e23d5300e92b9121c5b0e8e663b\glm-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="B:\ScranVox\build\_deps\glm-subbuild\CMakeFiles\ec9e7e23d5300e92b9121c5b0e8e663b\glm-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="B:\ScranVox\build\_deps\glm-subbuild\CMakeFiles\ec9e7e23d5300e92b9121c5b0e8e663b\glm-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="B:\ScranVox\build\_deps\glm-subbuild\CMakeFiles\ec9e7e23d5300e92b9121c5b0e8e663b\glm-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="B:\ScranVox\build\_deps\glm-subbuild\CMakeFiles\ec9e7e23d5300e92b9121c5b0e8e663b\glm-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="B:\ScranVox\build\_deps\glm-subbuild\CMakeFiles\ec9e7e23d5300e92b9121c5b0e8e663b\glm-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="B:\ScranVox\build\_deps\glm-subbuild\CMakeFiles\ec9e7e23d5300e92b9121c5b0e8e663b\glm-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="B:\ScranVox\build\_deps\glm-subbuild\CMakeFiles\3b90e481b0c09b6b047243b99ba57614\glm-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="B:\ScranVox\build\_deps\glm-subbuild\CMakeFiles\13db5cbfe6998f86d0ae234a627994c2\glm-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="B:\ScranVox\build\_deps\glm-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="B:\ScranVox\build\_deps\glm-subbuild\CMakeFiles\glm-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{DC155427-628B-3C41-8FED-6E5F13EFCEE9}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,24 @@
+^B:\SCRANVOX\BUILD\_DEPS\GLFW-BUILD\DOCS\DOXYFILE
+setlocal
+cd B:\ScranVox\build\_deps\glfw-build\docs
+if %errorlevel% neq 0 goto :cmEnd
+B:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\doxygen\bin\doxygen.exe"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\GLFW-SRC\DOCS\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SB:/ScranVox -BB:/ScranVox/build --check-stamp-file B:/ScranVox/build/_deps/glfw-build/docs/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

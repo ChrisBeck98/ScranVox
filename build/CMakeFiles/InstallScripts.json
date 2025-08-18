@@ -1,0 +1,13 @@
+{
+	"InstallScripts" : 
+	[
+		"B:/ScranVox/build/cmake_install.cmake",
+		"B:/ScranVox/build/_deps/glfw-build/cmake_install.cmake",
+		"B:/ScranVox/build/_deps/glfw-build/src/cmake_install.cmake",
+		"B:/ScranVox/build/_deps/glfw-build/docs/cmake_install.cmake",
+		"B:/ScranVox/build/_deps/glad-build/cmake_install.cmake",
+		"B:/ScranVox/build/_deps/glm-build/cmake_install.cmake",
+		"B:/ScranVox/build/_deps/glm-build/glm/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

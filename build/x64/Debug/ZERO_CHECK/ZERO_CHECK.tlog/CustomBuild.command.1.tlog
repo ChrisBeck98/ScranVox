@@ -1,0 +1,10 @@
+^B:\SCRANVOX\BUILD\CMAKEFILES\E6B8FFBD87B819354CAF4C9DF062C9CC\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SB:/ScranVox -BB:/ScranVox/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file B:/ScranVox/build/VoxelEngine.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

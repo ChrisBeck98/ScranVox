@@ -1,0 +1,11 @@
+B:\ScranVox\src\gfx\renderer.cpp;B:\ScranVox\build\voxel.dir\Debug\renderer.obj
+B:\ScranVox\src\gfx\shader.cpp;B:\ScranVox\build\voxel.dir\Debug\shader.obj
+B:\ScranVox\src\glm\detail\glm.cpp;B:\ScranVox\build\voxel.dir\Debug\glm.obj
+B:\ScranVox\src\main.cpp;B:\ScranVox\build\voxel.dir\Debug\main.obj
+B:\ScranVox\src\util\frustum.cpp;B:\ScranVox\build\voxel.dir\Debug\frustum.obj
+B:\ScranVox\src\util\thread_pool.cpp;B:\ScranVox\build\voxel.dir\Debug\thread_pool.obj
+B:\ScranVox\src\util\timer.cpp;B:\ScranVox\build\voxel.dir\Debug\timer.obj
+B:\ScranVox\src\world\chunk.cpp;B:\ScranVox\build\voxel.dir\Debug\chunk.obj
+B:\ScranVox\src\world\generation.cpp;B:\ScranVox\build\voxel.dir\Debug\generation.obj
+B:\ScranVox\src\world\mesher.cpp;B:\ScranVox\build\voxel.dir\Debug\mesher.obj
+B:\ScranVox\src\world\world.cpp;B:\ScranVox\build\voxel.dir\Debug\world.obj

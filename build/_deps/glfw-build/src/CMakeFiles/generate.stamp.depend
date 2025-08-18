@@ -1,0 +1,4 @@
+# CMake generation dependency list for this directory.
+B:/ScranVox/build/CMakeFiles/cmake.verify_globs
+B:/ScranVox/build/_deps/glfw-src/CMake/glfw3.pc.in
+B:/ScranVox/build/_deps/glfw-src/src/CMakeLists.txt

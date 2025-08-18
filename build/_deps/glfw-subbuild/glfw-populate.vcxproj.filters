@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="B:\ScranVox\build\_deps\glfw-subbuild\CMakeFiles\c7208efbb94e884c8cb60d6804b7783f\glfw-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="B:\ScranVox\build\_deps\glfw-subbuild\CMakeFiles\c7208efbb94e884c8cb60d6804b7783f\glfw-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="B:\ScranVox\build\_deps\glfw-subbuild\CMakeFiles\c7208efbb94e884c8cb60d6804b7783f\glfw-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="B:\ScranVox\build\_deps\glfw-subbuild\CMakeFiles\c7208efbb94e884c8cb60d6804b7783f\glfw-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="B:\ScranVox\build\_deps\glfw-subbuild\CMakeFiles\c7208efbb94e884c8cb60d6804b7783f\glfw-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="B:\ScranVox\build\_deps\glfw-subbuild\CMakeFiles\c7208efbb94e884c8cb60d6804b7783f\glfw-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="B:\ScranVox\build\_deps\glfw-subbuild\CMakeFiles\c7208efbb94e884c8cb60d6804b7783f\glfw-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="B:\ScranVox\build\_deps\glfw-subbuild\CMakeFiles\c7208efbb94e884c8cb60d6804b7783f\glfw-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="B:\ScranVox\build\_deps\glfw-subbuild\CMakeFiles\129de78be6bfa6452598336ee2c100d3\glfw-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="B:\ScranVox\build\_deps\glfw-subbuild\CMakeFiles\15acb3096e8d8756a4e4577c01871915\glfw-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="B:\ScranVox\build\_deps\glfw-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="B:\ScranVox\build\_deps\glfw-subbuild\CMakeFiles\glfw-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{51DDCE49-0D42-3490-81AD-355F7C6CA398}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

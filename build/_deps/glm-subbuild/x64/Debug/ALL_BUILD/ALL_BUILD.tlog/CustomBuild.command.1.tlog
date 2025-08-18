@@ -1,0 +1,10 @@
+^B:\SCRANVOX\BUILD\_DEPS\GLM-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SB:/ScranVox/build/_deps/glm-subbuild -BB:/ScranVox/build/_deps/glm-subbuild --check-stamp-file B:/ScranVox/build/_deps/glm-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

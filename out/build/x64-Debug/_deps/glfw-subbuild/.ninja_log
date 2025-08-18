@@ -1,0 +1,21 @@
+# ninja log v6
+11	216	7772129084413652	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir	c949b4ae1bc6662d
+11	216	7772129084413652	B:/ScranVox/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir	c949b4ae1bc6662d
+218	6377	7772129146014600	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download	1c285721152945ba
+218	6377	7772129146014600	B:/ScranVox/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download	1c285721152945ba
+6377	6838	7772129146144693	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	d136d7c376c45c75
+6377	6838	7772129146144693	B:/ScranVox/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	d136d7c376c45c75
+6839	6998	7772129152216549	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	593a4746db3453b4
+6839	6998	7772129152216549	B:/ScranVox/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	593a4746db3453b4
+6999	7196	7772129154213445	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	3a0154cdea2ed367
+6999	7196	7772129154213445	B:/ScranVox/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	3a0154cdea2ed367
+7197	7380	7772129156059983	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	fb5f11ea93bd3e2e
+7197	7380	7772129156059983	B:/ScranVox/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	fb5f11ea93bd3e2e
+7381	7527	7772129157540453	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	e0d3a27c4b296b7e
+7381	7527	7772129157540453	B:/ScranVox/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	e0d3a27c4b296b7e
+7528	7687	7772129159125805	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	ffccfb402a4ee62e
+7528	7687	7772129159125805	B:/ScranVox/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	ffccfb402a4ee62e
+7688	7905	7772129161311836	CMakeFiles/glfw-populate-complete	e5d2c0150a67adc2
+7688	7905	7772129161311836	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	e5d2c0150a67adc2
+7688	7905	7772129161311836	B:/ScranVox/out/build/x64-Debug/_deps/glfw-subbuild/CMakeFiles/glfw-populate-complete	e5d2c0150a67adc2
+7688	7905	7772129161311836	B:/ScranVox/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	e5d2c0150a67adc2

@@ -1,0 +1,256 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{D0D13FC2-27AF-336B-963B-1D47D826637D}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>docs</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="B:\ScranVox\build\_deps\glfw-build\docs\Doxyfile">
+      <BuildInParallel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</BuildInParallel>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Generating HTML documentation</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+cd B:\ScranVox\build\_deps\glfw-build\docs
+if %errorlevel% neq 0 goto :cmEnd
+B:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\doxygen\bin\doxygen.exe"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">B:\ScranVox\build\_deps\glfw-src\include\GLFW\glfw3.h;B:\ScranVox\build\_deps\glfw-src\include\GLFW\glfw3native.h;B:\ScranVox\build\_deps\glfw-src\docs\main.md;B:\ScranVox\build\_deps\glfw-src\docs\news.md;B:\ScranVox\build\_deps\glfw-src\docs\quick.md;B:\ScranVox\build\_deps\glfw-src\docs\moving.md;B:\ScranVox\build\_deps\glfw-src\docs\compile.md;B:\ScranVox\build\_deps\glfw-src\docs\build.md;B:\ScranVox\build\_deps\glfw-src\docs\intro.md;B:\ScranVox\build\_deps\glfw-src\docs\context.md;B:\ScranVox\build\_deps\glfw-src\docs\monitor.md;B:\ScranVox\build\_deps\glfw-src\docs\window.md;B:\ScranVox\build\_deps\glfw-src\docs\input.md;B:\ScranVox\build\_deps\glfw-src\docs\vulkan.md;B:\ScranVox\build\_deps\glfw-src\docs\compat.md;B:\ScranVox\build\_deps\glfw-src\docs\internal.md;B:\ScranVox\build\_deps\glfw-src\docs\DoxygenLayout.xml;B:\ScranVox\build\_deps\glfw-src\docs\header.html;B:\ScranVox\build\_deps\glfw-src\docs\footer.html;B:\ScranVox\build\_deps\glfw-src\docs\extra.css;B:\ScranVox\build\_deps\glfw-src\docs\spaces.svg;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">B:\ScranVox\build\_deps\glfw-build\docs\html\index.html</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <BuildInParallel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</BuildInParallel>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Generating HTML documentation</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+cd B:\ScranVox\build\_deps\glfw-build\docs
+if %errorlevel% neq 0 goto :cmEnd
+B:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\doxygen\bin\doxygen.exe"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">B:\ScranVox\build\_deps\glfw-src\include\GLFW\glfw3.h;B:\ScranVox\build\_deps\glfw-src\include\GLFW\glfw3native.h;B:\ScranVox\build\_deps\glfw-src\docs\main.md;B:\ScranVox\build\_deps\glfw-src\docs\news.md;B:\ScranVox\build\_deps\glfw-src\docs\quick.md;B:\ScranVox\build\_deps\glfw-src\docs\moving.md;B:\ScranVox\build\_deps\glfw-src\docs\compile.md;B:\ScranVox\build\_deps\glfw-src\docs\build.md;B:\ScranVox\build\_deps\glfw-src\docs\intro.md;B:\ScranVox\build\_deps\glfw-src\docs\context.md;B:\ScranVox\build\_deps\glfw-src\docs\monitor.md;B:\ScranVox\build\_deps\glfw-src\docs\window.md;B:\ScranVox\build\_deps\glfw-src\docs\input.md;B:\ScranVox\build\_deps\glfw-src\docs\vulkan.md;B:\ScranVox\build\_deps\glfw-src\docs\compat.md;B:\ScranVox\build\_deps\glfw-src\docs\internal.md;B:\ScranVox\build\_deps\glfw-src\docs\DoxygenLayout.xml;B:\ScranVox\build\_deps\glfw-src\docs\header.html;B:\ScranVox\build\_deps\glfw-src\docs\footer.html;B:\ScranVox\build\_deps\glfw-src\docs\extra.css;B:\ScranVox\build\_deps\glfw-src\docs\spaces.svg;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">B:\ScranVox\build\_deps\glfw-build\docs\html\index.html</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <BuildInParallel Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</BuildInParallel>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Generating HTML documentation</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+cd B:\ScranVox\build\_deps\glfw-build\docs
+if %errorlevel% neq 0 goto :cmEnd
+B:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\doxygen\bin\doxygen.exe"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">B:\ScranVox\build\_deps\glfw-src\include\GLFW\glfw3.h;B:\ScranVox\build\_deps\glfw-src\include\GLFW\glfw3native.h;B:\ScranVox\build\_deps\glfw-src\docs\main.md;B:\ScranVox\build\_deps\glfw-src\docs\news.md;B:\ScranVox\build\_deps\glfw-src\docs\quick.md;B:\ScranVox\build\_deps\glfw-src\docs\moving.md;B:\ScranVox\build\_deps\glfw-src\docs\compile.md;B:\ScranVox\build\_deps\glfw-src\docs\build.md;B:\ScranVox\build\_deps\glfw-src\docs\intro.md;B:\ScranVox\build\_deps\glfw-src\docs\context.md;B:\ScranVox\build\_deps\glfw-src\docs\monitor.md;B:\ScranVox\build\_deps\glfw-src\docs\window.md;B:\ScranVox\build\_deps\glfw-src\docs\input.md;B:\ScranVox\build\_deps\glfw-src\docs\vulkan.md;B:\ScranVox\build\_deps\glfw-src\docs\compat.md;B:\ScranVox\build\_deps\glfw-src\docs\internal.md;B:\ScranVox\build\_deps\glfw-src\docs\DoxygenLayout.xml;B:\ScranVox\build\_deps\glfw-src\docs\header.html;B:\ScranVox\build\_deps\glfw-src\docs\footer.html;B:\ScranVox\build\_deps\glfw-src\docs\extra.css;B:\ScranVox\build\_deps\glfw-src\docs\spaces.svg;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">B:\ScranVox\build\_deps\glfw-build\docs\html\index.html</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <BuildInParallel Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</BuildInParallel>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Generating HTML documentation</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+cd B:\ScranVox\build\_deps\glfw-build\docs
+if %errorlevel% neq 0 goto :cmEnd
+B:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\doxygen\bin\doxygen.exe"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">B:\ScranVox\build\_deps\glfw-src\include\GLFW\glfw3.h;B:\ScranVox\build\_deps\glfw-src\include\GLFW\glfw3native.h;B:\ScranVox\build\_deps\glfw-src\docs\main.md;B:\ScranVox\build\_deps\glfw-src\docs\news.md;B:\ScranVox\build\_deps\glfw-src\docs\quick.md;B:\ScranVox\build\_deps\glfw-src\docs\moving.md;B:\ScranVox\build\_deps\glfw-src\docs\compile.md;B:\ScranVox\build\_deps\glfw-src\docs\build.md;B:\ScranVox\build\_deps\glfw-src\docs\intro.md;B:\ScranVox\build\_deps\glfw-src\docs\context.md;B:\ScranVox\build\_deps\glfw-src\docs\monitor.md;B:\ScranVox\build\_deps\glfw-src\docs\window.md;B:\ScranVox\build\_deps\glfw-src\docs\input.md;B:\ScranVox\build\_deps\glfw-src\docs\vulkan.md;B:\ScranVox\build\_deps\glfw-src\docs\compat.md;B:\ScranVox\build\_deps\glfw-src\docs\internal.md;B:\ScranVox\build\_deps\glfw-src\docs\DoxygenLayout.xml;B:\ScranVox\build\_deps\glfw-src\docs\header.html;B:\ScranVox\build\_deps\glfw-src\docs\footer.html;B:\ScranVox\build\_deps\glfw-src\docs\extra.css;B:\ScranVox\build\_deps\glfw-src\docs\spaces.svg;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">B:\ScranVox\build\_deps\glfw-build\docs\html\index.html</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="B:\ScranVox\build\_deps\glfw-src\docs\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule B:/ScranVox/build/_deps/glfw-src/docs/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SB:/ScranVox -BB:/ScranVox/build --check-stamp-file B:/ScranVox/build/_deps/glfw-build/docs/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">B:\ScranVox\build\CMakeFiles\cmake.verify_globs;B:\ScranVox\build\_deps\glfw-src\docs\Doxyfile.in;C:\Program Files\CMake\share\cmake-4.1\Modules\FindDoxygen.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindPackageMessage.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">B:\ScranVox\build\_deps\glfw-build\docs\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule B:/ScranVox/build/_deps/glfw-src/docs/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SB:/ScranVox -BB:/ScranVox/build --check-stamp-file B:/ScranVox/build/_deps/glfw-build/docs/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">B:\ScranVox\build\CMakeFiles\cmake.verify_globs;B:\ScranVox\build\_deps\glfw-src\docs\Doxyfile.in;C:\Program Files\CMake\share\cmake-4.1\Modules\FindDoxygen.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindPackageMessage.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">B:\ScranVox\build\_deps\glfw-build\docs\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule B:/ScranVox/build/_deps/glfw-src/docs/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SB:/ScranVox -BB:/ScranVox/build --check-stamp-file B:/ScranVox/build/_deps/glfw-build/docs/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">B:\ScranVox\build\CMakeFiles\cmake.verify_globs;B:\ScranVox\build\_deps\glfw-src\docs\Doxyfile.in;C:\Program Files\CMake\share\cmake-4.1\Modules\FindDoxygen.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindPackageMessage.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">B:\ScranVox\build\_deps\glfw-build\docs\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule B:/ScranVox/build/_deps/glfw-src/docs/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SB:/ScranVox -BB:/ScranVox/build --check-stamp-file B:/ScranVox/build/_deps/glfw-build/docs/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">B:\ScranVox\build\CMakeFiles\cmake.verify_globs;B:\ScranVox\build\_deps\glfw-src\docs\Doxyfile.in;C:\Program Files\CMake\share\cmake-4.1\Modules\FindDoxygen.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindPackageMessage.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">B:\ScranVox\build\_deps\glfw-build\docs\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="B:\ScranVox\build\_deps\glfw-build\docs\html\index.html">
+    </None>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="B:\ScranVox\build\ZERO_CHECK.vcxproj">
+      <Project>{5F350117-4893-308A-A15C-FC6640C5D2F4}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

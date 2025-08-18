@@ -1,0 +1,150 @@
+^B:\SCRANVOX\BUILD\_DEPS\FASTNOISELITE-SUBBUILD\CMAKEFILES\C1A2B146DC7378A711E1011954B542C0\FASTNOISELITE-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P B:/ScranVox/build/_deps/fastnoiselite-subbuild/fastnoiselite-populate-prefix/tmp/fastnoiselite-populate-mkdirs.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch B:/ScranVox/build/_deps/fastnoiselite-subbuild/fastnoiselite-populate-prefix/src/fastnoiselite-populate-stamp/Debug/fastnoiselite-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\FASTNOISELITE-SUBBUILD\CMAKEFILES\C1A2B146DC7378A711E1011954B542C0\FASTNOISELITE-POPULATE-DOWNLOAD.RULE
+setlocal
+cd B:\ScranVox\build\_deps
+if %errorlevel% neq 0 goto :cmEnd
+B:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P B:/ScranVox/build/_deps/fastnoiselite-subbuild/fastnoiselite-populate-prefix/tmp/fastnoiselite-populate-gitclone.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch B:/ScranVox/build/_deps/fastnoiselite-subbuild/fastnoiselite-populate-prefix/src/fastnoiselite-populate-stamp/Debug/fastnoiselite-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\FASTNOISELITE-SUBBUILD\CMAKEFILES\C1A2B146DC7378A711E1011954B542C0\FASTNOISELITE-POPULATE-UPDATE.RULE
+setlocal
+cd B:\ScranVox\build\_deps\fastnoiselite-src
+if %errorlevel% neq 0 goto :cmEnd
+B:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P B:/ScranVox/build/_deps/fastnoiselite-subbuild/fastnoiselite-populate-prefix/tmp/fastnoiselite-populate-gitupdate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\FASTNOISELITE-SUBBUILD\CMAKEFILES\C1A2B146DC7378A711E1011954B542C0\FASTNOISELITE-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch B:/ScranVox/build/_deps/fastnoiselite-subbuild/fastnoiselite-populate-prefix/src/fastnoiselite-populate-stamp/Debug/fastnoiselite-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\FASTNOISELITE-SUBBUILD\CMAKEFILES\C1A2B146DC7378A711E1011954B542C0\FASTNOISELITE-POPULATE-CONFIGURE.RULE
+setlocal
+cd B:\ScranVox\build\_deps\fastnoiselite-build
+if %errorlevel% neq 0 goto :cmEnd
+B:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch B:/ScranVox/build/_deps/fastnoiselite-subbuild/fastnoiselite-populate-prefix/src/fastnoiselite-populate-stamp/Debug/fastnoiselite-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\FASTNOISELITE-SUBBUILD\CMAKEFILES\C1A2B146DC7378A711E1011954B542C0\FASTNOISELITE-POPULATE-BUILD.RULE
+setlocal
+cd B:\ScranVox\build\_deps\fastnoiselite-build
+if %errorlevel% neq 0 goto :cmEnd
+B:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch B:/ScranVox/build/_deps/fastnoiselite-subbuild/fastnoiselite-populate-prefix/src/fastnoiselite-populate-stamp/Debug/fastnoiselite-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\FASTNOISELITE-SUBBUILD\CMAKEFILES\C1A2B146DC7378A711E1011954B542C0\FASTNOISELITE-POPULATE-INSTALL.RULE
+setlocal
+cd B:\ScranVox\build\_deps\fastnoiselite-build
+if %errorlevel% neq 0 goto :cmEnd
+B:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch B:/ScranVox/build/_deps/fastnoiselite-subbuild/fastnoiselite-populate-prefix/src/fastnoiselite-populate-stamp/Debug/fastnoiselite-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\FASTNOISELITE-SUBBUILD\CMAKEFILES\C1A2B146DC7378A711E1011954B542C0\FASTNOISELITE-POPULATE-TEST.RULE
+setlocal
+cd B:\ScranVox\build\_deps\fastnoiselite-build
+if %errorlevel% neq 0 goto :cmEnd
+B:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch B:/ScranVox/build/_deps/fastnoiselite-subbuild/fastnoiselite-populate-prefix/src/fastnoiselite-populate-stamp/Debug/fastnoiselite-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\FASTNOISELITE-SUBBUILD\CMAKEFILES\934EEDAD8FBFFDAD7DA95F952575B285\FASTNOISELITE-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory B:/ScranVox/build/_deps/fastnoiselite-subbuild/CMakeFiles/Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch B:/ScranVox/build/_deps/fastnoiselite-subbuild/CMakeFiles/Debug/fastnoiselite-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch B:/ScranVox/build/_deps/fastnoiselite-subbuild/fastnoiselite-populate-prefix/src/fastnoiselite-populate-stamp/Debug/fastnoiselite-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\FASTNOISELITE-SUBBUILD\CMAKEFILES\A8FC8623D8CF8F9BA75BF896CCEC9F39\FASTNOISELITE-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^B:\SCRANVOX\BUILD\_DEPS\FASTNOISELITE-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SB:/ScranVox/build/_deps/fastnoiselite-subbuild -BB:/ScranVox/build/_deps/fastnoiselite-subbuild --check-stamp-file B:/ScranVox/build/_deps/fastnoiselite-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "B:/ScranVox/build/_deps/fastnoiselite-subbuild/CMakeFiles/fastnoiselite-populate"
+		},
+		{
+			"file" : "B:/ScranVox/build/_deps/fastnoiselite-subbuild/CMakeFiles/a8fc8623d8cf8f9ba75bf896ccec9f39/fastnoiselite-populate.rule"
+		},
+		{
+			"file" : "B:/ScranVox/build/_deps/fastnoiselite-subbuild/CMakeFiles/934eedad8fbffdad7da95f952575b285/fastnoiselite-populate-complete.rule"
+		},
+		{
+			"file" : "B:/ScranVox/build/_deps/fastnoiselite-subbuild/CMakeFiles/c1a2b146dc7378a711e1011954b542c0/fastnoiselite-populate-build.rule"
+		},
+		{
+			"file" : "B:/ScranVox/build/_deps/fastnoiselite-subbuild/CMakeFiles/c1a2b146dc7378a711e1011954b542c0/fastnoiselite-populate-configure.rule"
+		},
+		{
+			"file" : "B:/ScranVox/build/_deps/fastnoiselite-subbuild/CMakeFiles/c1a2b146dc7378a711e1011954b542c0/fastnoiselite-populate-download.rule"
+		},
+		{
+			"file" : "B:/ScranVox/build/_deps/fastnoiselite-subbuild/CMakeFiles/c1a2b146dc7378a711e1011954b542c0/fastnoiselite-populate-install.rule"
+		},
+		{
+			"file" : "B:/ScranVox/build/_deps/fastnoiselite-subbuild/CMakeFiles/c1a2b146dc7378a711e1011954b542c0/fastnoiselite-populate-mkdir.rule"
+		},
+		{
+			"file" : "B:/ScranVox/build/_deps/fastnoiselite-subbuild/CMakeFiles/c1a2b146dc7378a711e1011954b542c0/fastnoiselite-populate-patch.rule"
+		},
+		{
+			"file" : "B:/ScranVox/build/_deps/fastnoiselite-subbuild/CMakeFiles/c1a2b146dc7378a711e1011954b542c0/fastnoiselite-populate-test.rule"
+		},
+		{
+			"file" : "B:/ScranVox/build/_deps/fastnoiselite-subbuild/CMakeFiles/c1a2b146dc7378a711e1011954b542c0/fastnoiselite-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"fastnoiselite-populate"
+		],
+		"name" : "fastnoiselite-populate"
+	}
+}

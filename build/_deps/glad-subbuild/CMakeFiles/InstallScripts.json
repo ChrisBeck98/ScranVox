@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"B:/ScranVox/build/_deps/glad-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

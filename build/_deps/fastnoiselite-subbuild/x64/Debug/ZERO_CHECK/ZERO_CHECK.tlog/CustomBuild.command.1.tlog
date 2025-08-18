@@ -1,0 +1,10 @@
+^B:\SCRANVOX\BUILD\_DEPS\FASTNOISELITE-SUBBUILD\CMAKEFILES\A8FC8623D8CF8F9BA75BF896CCEC9F39\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SB:/ScranVox/build/_deps/fastnoiselite-subbuild -BB:/ScranVox/build/_deps/fastnoiselite-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file B:/ScranVox/build/_deps/fastnoiselite-subbuild/fastnoiselite-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
